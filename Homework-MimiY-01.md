@@ -8,7 +8,8 @@
    - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/02_pixels.md)
 
 * READ AND WATCH:
-   * [Why isn't the sky blue?](https://www.wnycstudios.org/podcasts/radiolab/segments/211213-sky-isnt-blue) | [More podcasts on how we experience color.](https://www.wnycstudios.org/podcasts/radiolab/episodes/211119-colors)
+   * [Why isn't the sky blue? and other questions about how we see(?) or construct color.](https://radiolab.org/episodes/211119-colors)
+        * Start at 48:00 for "Why is the sky blue?" However the entire show is pretty interesting.
    * [Computational Color](http://printingcode.runemadsen.com/lecture-color/) (Don't worry about Rune.js example code.) | [Accompanying code examples written in p5.js](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
    * [Make your pictures beautiful with a touch of deep learning magic](https://towardsdatascience.com/make-your-pictures-beautiful-with-a-touch-of-machine-learning-magic-31672daa3032)
    * [Introduction to Neural Networks and Pixel Analysis](https://www.youtube.com/watch?v=aircAruvnKk) (20 minutes, but be prepared to spend an hour. Don't try to watch on 2x speed.)
