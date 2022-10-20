@@ -5,8 +5,9 @@
    - [loadImage() versus createImage()](https://editor.p5js.org/icm4.0/sketches/RLUksvNDc)
    - [Converting x,y to i](https://editor.p5js.org/icm4.0/sketches/UkFZnKDee3)
    - [Pixelated cat with get(x,y)](https://editor.p5js.org/icm4.0/sketches/OgOgo9oXQ)
-   - [Pixelated mirror with createCapture()](https://editor.p5js.org/icm4.0/sketches/OGSIfgFgy) | [Faster version](https://editor.p5js.org/icm4.0/sketches/eW8CgcFKWs)
+   - [Slow pixelated video mirror with get()](https://editor.p5js.org/icm4.0/sketches/OGSIfgFgy) | [Faster version with pixels[] array](https://editor.p5js.org/icm4.0/sketches/eW8CgcFKWs)
    - [color functions](https://editor.p5js.org/icm4.0/sketches/gIO1MKZW6)
+   - [Walking color space with HSB and mouseX](https://editor.p5js.org/icm4.0/sketches/B8y-PccHw)
 
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/1YG3oxAnrwK1njNsLmYGlbRI2wiZStWpJDUEJ2BZ4PTM/edit?usp=sharing).
