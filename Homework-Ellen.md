@@ -39,7 +39,7 @@ Before class, read and/or watch the assigned tutorials about computational media
 #### Weekly Worksheet 
 There are worksheets* (linked below) to practice techniques introduced in this course. You are expected to add links to your p5 sketches directly in these documents.
 
-#### Creative Assignments and Documentation**
+#### Creative Assignments and Documentation
 There are also open-ended exercises to explore the topics for creative expression. You are expected to document your process, include a link to your p5 sketch, and answer these questions:
 - What did you do?
 - What worked?
