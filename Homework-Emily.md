@@ -10,6 +10,7 @@
    - [Complete this worksheet](https://docs.google.com/document/d/117DzB4RHp0rzzbMkLKQPrDkzQMt_wV3ZUuFLeXlrc-Y/edit).
    - Work in pairs. Due in 2 weeks. Create and/or manipulate an image or video at the pixel level to create an alternative of the reality depicted in the source image. Describe in 1-3 keywords how your image feels different from the source image. Create a blog post documenting your work.
    - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/02_pixels.md)
+   - Pairs: Daniel + Austen, Cesar + Lang, Dre + Anna, Mica + Oliver, Michelle + Efrat + Ranna
 
 
 * READ AND WATCH:
