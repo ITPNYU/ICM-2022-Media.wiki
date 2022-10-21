@@ -5,7 +5,6 @@
    - [Converting x,y to i](https://editor.p5js.org/icm4.0/sketches/UkFZnKDee3)
    - [Pixelated cat with get(x,y)](https://editor.p5js.org/icm4.0/sketches/OgOgo9oXQ)
    - [Slow pixelated video mirror with get()](https://editor.p5js.org/icm4.0/sketches/OGSIfgFgy) | [Faster version with pixels[] array](https://editor.p5js.org/icm4.0/sketches/eW8CgcFKWs)
-   - [color functions](https://editor.p5js.org/icm4.0/sketches/gIO1MKZW6)
    - [Walking color space with HSB and mouseX](https://editor.p5js.org/icm4.0/sketches/B8y-PccHw)
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/117DzB4RHp0rzzbMkLKQPrDkzQMt_wV3ZUuFLeXlrc-Y/edit).
