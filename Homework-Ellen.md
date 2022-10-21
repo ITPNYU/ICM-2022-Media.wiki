@@ -1,0 +1,8 @@
+| Section 06 Info |  |
+| :--- | ----------- |
+| Meeting Time   | Tues 9:30am - 12:00pm ET |
+| Location   | Room 412 |
+| Contact | [ellen.nickles@nyu.edu](mailto:ellen.nickles@nyu.edu)<br>On weekdays I aim to respond within 24 hours |
+| Office Hours  | Mon 2:30pm – 4:30pm<br>Tue 1:00pm – 3:00pm<br>[Sign up here](https://calendar.google.com/calendar/selfsched?sstoken=UUJBXzVpUFp3azhlfGRlZmF1bHR8MDk4NDA1OWMzNzEyMThhZjVkMTgzYWI3YmUxMWNmY2M) for Zoom or in person (near Design Lab) |
+| Support | [Resident office hours](https://itp.nyu.edu/help/office-hours/) (schedule) <br>[The Coding Lab](https://codinglab.itp.io/) (schedule or drop-in help)<br>[How to ask code-related questions: examples](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions) | 
+| Additional Materials  | [Submit creative assignments](https://forms.gle/A8XWjVXGjZheys2j7)<br>[Assignment responses](https://docs.google.com/spreadsheets/d/1qAG-Aqf_vR6gruUajFKudqcAl_tEG5UMtaAvrr1bPTI/edit?resourcekey#gid=28739145)<br>[Our Miro board](https://tinyurl.com/icm22-miro)<br>[Course syllabus](https://github.com/ITPNYU/ICM-2022-Code)<br>p5.js [Reference](https://p5js.org/reference/) / [Web Editor](https://editor.p5js.org/)<br>The Coding Train's [Intro to p5.js](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)<br>Allison Parrish’s [Creative Coding Notes](https://creative-coding.decontextualize.com/)<br>xin xin's [Intro to p5.js](https://www.youtube.com/playlist?list=PLT233rQkMw761t_nQ_6GkejNT1g3Ew4PU)<br>Qtv's [Creative Coding tutorials in Chinese](https://www.youtube.com/channel/UCzMs9qg50AW2LEpLDzHT5NA/videos) ([also on bilibili](https://space.bilibili.com/442343394))<br>[HappyCoding.io](https://happycoding.io/)
