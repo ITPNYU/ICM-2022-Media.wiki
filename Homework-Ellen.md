@@ -9,7 +9,7 @@
 
 ## Contents
 - [About Our Course](https://github.com/ITPNYU/ICM-2022-Media/wiki/Homework-Ellen/#about-our-course)
-- Week 8 • Nov 1 • Images, Pixels, Color
+- [Week 8 • Nov 1 • Images, Pixels, Color](https://github.com/ITPNYU/ICM-2022-Media/wiki/Homework-Ellen#week-8--nov-1--images-pixels-color)
 - Week 9 • Nov 8 • Video and Pose Detection
 - Week 10 • Nov 15 • Sound
 - Week 11 • Nov 22 • Text and Data
