@@ -9,10 +9,10 @@
 
 ## Contents
 - [About Our Course](https://github.com/ITPNYU/ICM-2022-Media/wiki/Homework-Ellen/#about-our-course)
-- Week 8 • Nov 1 • TBA
-- Week 9 • Nov 8 • TBA
-- Week 10 • Nov 15 • TBA
-- Week 11 • Nov 22 • TBA
+- Week 8 • Nov 1 • Images, Pixels, Color
+- Week 9 • Nov 8 • Video and Pose Detection
+- Week 10 • Nov 15 • Sound
+- Week 11 • Nov 22 • Text and Data
 - Week 12 • Nov 29 • Final Project Proposals 
 - Week 13 • Dec 6 • Final Project User Testing
 - Week 14 • Dec 13 • Final Project Presentations
@@ -57,4 +57,4 @@ A big part of learning at ITP is learning from each other. Share your work and i
 
 **If you are struggling with the weekly assignments, put your energy into writing about what didn't work and how you tried to solve it. It is totally okay to vent your frustrations. Document your work to reference later and to help you synthesize what you did and tried to do.
 
-## Week 8 • Nov 1 • TBA
+## Week 8 • Nov 1 • Images, Pixels, Color
