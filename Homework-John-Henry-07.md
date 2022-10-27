@@ -34,8 +34,9 @@ All assignments are **due the night before class**
 
 ## Weeks 1 - 7 Code
 
-[ICM-2022-Code](https://github.com/ITPNYU/ICM-2022-Code)
-[Homework Weeks 1 - 7](https://github.com/ITPNYU/ICM-2022-Code/wiki/Homework-John-Henry-07)
+- [ICM-2022-Code](https://github.com/ITPNYU/ICM-2022-Code)
+
+- [Homework Weeks 1 - 7](https://github.com/ITPNYU/ICM-2022-Code/wiki/Homework-John-Henry-07)
 
 ---
 
