@@ -1,9 +1,10 @@
 ICM Section 02 • Meeting Wednesday 12:10PM - 2:40PM EST in Room 411
 
-## Contents
-
 - [Contacting John Henry](https://github.com/ITPNYU/ICM-2022-Media/blob/master/sections/02_JohnHenry.md)
 - [About Our Course](https://github.com/ITPNYU/ICM-2022-Media#icm-2022-media)
+
+## Contents
+
 - [Week 8 Images](#week-8-images)
 <!--
 - [Week 9 Video](#week-9-video)
