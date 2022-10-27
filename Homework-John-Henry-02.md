@@ -19,6 +19,10 @@ ICM Section 02 • Meeting Wednesday 12:10PM - 2:40PM EST in Room 411
 
 - [Office Hours](https://calendar.google.com/calendar/u/0/selfsched?sstoken=UUdFT1BmNTVfLW5BfGRlZmF1bHR8YmZmMzM3NDFjYjFmMGE4NDI1YTFlNWEzNGQwMGY3NTk)
 
+## Sketches from class
+
+[Sketches from class](https://editor.p5js.org/jht1493/sketches)
+
 ## Homework Form
 
 Submit all assignments using [our homework form](https://docs.google.com/forms/d/1KDQVoxeFZhaDCSlmlRQfXMVYMfKMFKL7zEUqCtlzk38/edit)
