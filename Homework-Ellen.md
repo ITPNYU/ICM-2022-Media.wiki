@@ -108,7 +108,7 @@ Hsin-Chien Huang](https://www.youtube.com/watch?v=AvHYZO3yKD4)
 ### Assignment due the night before our next class:
 - PRACTICE • [Week 8 Worksheet](https://docs.google.com/document/d/14gEiFU688AXsP3Uc3Y5qreosRpV56Zags8ejTMTDJz8/edit)
 - CREATE • PARTS OF A WHOLE
-    - Create and/or manipulate an image using pixel regions and/or individual pixels to create an alternative of the reality depicted in the source image. Describe in 1-3 keywords how your image feels different from the source image. Write a [blog post]() documenting your process and result. Work with any kind of imagery you want. Whatever you choose, you might consider these [elements of a photograph](https://github.com/ellennickles/xphoto-s22/blob/main/resources/photograph-elements.md) in your computional approach:
+    - Create and/or manipulate an image using pixel regions and/or individual pixels to create an alternative of the reality depicted in the source image. Describe in 1-3 keywords how your image feels different from the source image. Write a [blog post](https://github.com/ITPNYU/ICM-2022-Media/wiki/Homework-Ellen#creative-assignments-and-documentation) documenting your process and result. Work with any kind of imagery you want. Whatever you choose, you might consider these [elements of a photograph](https://github.com/ellennickles/xphoto-s22/blob/main/resources/photograph-elements.md) in your computional approach:
        - Techniques and attributes: Light, focus, time, motion, vantage point/point of view, framing, cropping, composition
        - Composition: Shape, line, angle, color and tone, pattern, depth, overall composition
        - Content: Subject, background, foreground, people, story, mood/feeling, symbol/metaphor, style, genre, artist's intention/purpose, meaning
