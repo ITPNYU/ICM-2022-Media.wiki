@@ -1,6 +1,6 @@
 ICM Section 07 • Meeting Tuesday 12:10PM - 2:40PM EST in Room 411
 
-- [Contacting John Henry](https://github.com/ITPNYU/ICM-2022-Media/blob/master/sections/07_JohnHenry.md)
+- [Section Info and Dates](https://github.com/ITPNYU/ICM-2022-Media/blob/master/sections/07_JohnHenry.md)
 - [About Our Course](https://github.com/ITPNYU/ICM-2022-Media#icm-2022-media)
 
 ## Contents
