@@ -65,7 +65,6 @@ A big part of learning at ITP is learning from each other. Share your work and i
 - Objects with images
 - Pixel regions
 - Pixel manipulation
-- Color functions
 
 ### Examples:
 - Syllabus resources
@@ -87,9 +86,6 @@ A big part of learning at ITP is learning from each other. Share your work and i
     - [Image pixel array](https://editor.p5js.org/enickles/sketches/6BNszlTk3)
     - [Pixelated image](https://editor.p5js.org/enickles/sketches/60f4ynaEu)
     - [Pixeled image with `get()`](https://editor.p5js.org/enickles/sketches/uxlAL8AQ7)
-    - [Color functions](https://editor.p5js.org/enickles/sketches/JNfiMOB8z)
-    - [Mapping across HSB](https://editor.p5js.org/enickles/sketches/MF70D697-)
-    - [Computational color](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
 - Related projects
     - [gämma by p1xelfool](https://feralfile.com/exhibitions/gamma-mev)
     - [Joiri Minaya’s #dominicanwomangooglesearch](http://www.joiriminaya.com/dominicanwomengooglesearch)
@@ -101,14 +97,14 @@ Hsin-Chien Huang](https://www.youtube.com/watch?v=AvHYZO3yKD4)
     - [Joiners by David Hockney](https://www.google.com/search?q=David+Hockney%E2%80%99s+%E2%80%9CJoiners%E2%80%9D&client=firefox-b-1-d&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiyz_m4idPsAhVEMt8KHRFxA_kQ_AUoAXoECA4QAw&biw=1304&bih=938)
     - [Garbage Selfie by Jenny Odell](https://www.jennyodell.com/garbage.html) 
     - [Pushin' Pusheen Pixels by August Luhrs](https://github.com/itpresidents/icm-help-sessions-2020/blob/master/session-06/session-06-example.md)
-    - [2D Water Ripple Coding Challenge](https://thecodingtrain.com/CodingChallenges/102-2d-water-ripple.html) 
+    - [2D Water Ripple Coding Challenge](https://thecodingtrain.com/challenges/102-2d-water-ripple) ([p5 version by Lisa Jamhoury](https://editor.p5js.org/enickles/sketches/fQw37M5rs))
     - First 1/3 of [Coding Train Coding Challenge: Slitscan Time Displacement Effect](https://thecodingtrain.com/challenges/164-slitscan) using the [`copy()`](https://p5js.org/reference/#/p5.Image/copy) function with images
     - *Free NYTimes subscription via [NYU](https://guides.nyu.edu/blog/NYU-Libraries-Launches-Free-Access-to-New-York-Times-and-Wall-Street-Journal)
 
 ### Assignment due the night before our next class:
 - PRACTICE • [Week 8 Worksheet](https://docs.google.com/document/d/14gEiFU688AXsP3Uc3Y5qreosRpV56Zags8ejTMTDJz8/edit)
 - CREATE • PARTS OF A WHOLE
-    - Create and/or manipulate an image using pixel regions and/or individual pixels to create an alternative of the reality depicted in the source image. Describe in 1-3 keywords how your image feels different from the source image. Write a [blog post](https://github.com/ITPNYU/ICM-2022-Media/wiki/Homework-Ellen#creative-assignments-and-documentation) documenting your process and result. Work with any kind of imagery you want. Whatever you choose, you might consider these [elements of a photograph](https://github.com/ellennickles/xphoto-s22/blob/main/resources/photograph-elements.md) in your computional approach:
+    - Create and/or manipulate an image using pixel regions and/or individual pixels to create an alternative reality from that depicted in the source image. Describe in 1-3 keywords how your image feels different from the source image. Write a [blog post](https://github.com/ITPNYU/ICM-2022-Media/wiki/Homework-Ellen#creative-assignments-and-documentation) documenting your process and result. Work with any kind of imagery you want. Whatever you choose, you might consider these [elements of a photograph](https://github.com/ellennickles/xphoto-s22/blob/main/resources/photograph-elements.md) in your computational approach:
        - Techniques and attributes: Light, focus, time, motion, vantage point/point of view, framing, cropping, composition
        - Composition: Shape, line, angle, color and tone, pattern, depth, overall composition
        - Content: Subject, background, foreground, people, story, mood/feeling, symbol/metaphor, style, genre, artist's intention/purpose, meaning
