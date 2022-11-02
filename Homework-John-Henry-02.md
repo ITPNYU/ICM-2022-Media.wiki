@@ -105,3 +105,5 @@ All assignments are **due the night before class**
 ### Assignment due the night before our next class:
 
 - CREATE/EXPLORE • Create a sketch that manipulates a video in either time or color. Use the camera or a movie file. Create a blog post documenting your work.
+
+- Submit links to post and sketches [in this form](https://docs.google.com/forms/d/1KDQVoxeFZhaDCSlmlRQfXMVYMfKMFKL7zEUqCtlzk38/edit).
