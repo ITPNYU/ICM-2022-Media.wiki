@@ -85,7 +85,7 @@ A big part of learning at ITP is learning from each other. Share your work and i
     - [Canvas pixel array](https://editor.p5js.org/enickles/sketches/kk3ZdCHd7)
     - [Image pixel array - change pixel color](https://editor.p5js.org/enickles/sketches/6BNszlTk3)
     - [Pixelated image using pixel array - just get pixel color](https://editor.p5js.org/enickles/sketches/60f4ynaEu)
-    - [Pixeled image with `get()`](https://editor.p5js.org/enickles/sketches/uxlAL8AQ7)
+    - [Pixelated image with `get()`](https://editor.p5js.org/enickles/sketches/uxlAL8AQ7)
 - Related projects
     - [gämma by p1xelfool](https://feralfile.com/exhibitions/gamma-mev)
     - [Joiri Minaya’s #dominicanwomangooglesearch](http://www.joiriminaya.com/dominicanwomengooglesearch)
