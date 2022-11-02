@@ -80,5 +80,6 @@ All assignments are **due the night before class**
 
 **Resources:**
 
-- [Week 9 syllabus resources](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/02_pixels.md)
+- [Week 9 syllabus resources](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/02_pixels.md)
+
 - [Sketch collection for Week 9](https://editor.p5js.org/jht1493/collections/4fE4Q_kUE)
