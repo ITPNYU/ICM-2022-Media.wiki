@@ -6,8 +6,8 @@ ICM Section 02 • Meeting Wednesday 12:10PM - 2:40PM EST in Room 411
 ## Contents
 
 - [Week 8 Images](#week-8-images)
-<!--
 - [Week 9 Video](#week-9-video)
+<!--
 - [Week 10 Sound Analysis](#week-10-sound-analysis)
 - [Week 11 Sound Synthesis](#week-11-sound-synthesis)
 - [Week 12 Text Data](#week-12-text-data)
@@ -78,7 +78,30 @@ All assignments are **due the night before class**
   - [Video 11.7 slit-scan video](https://www.youtube.com/watch?v=YqVbuMPIRwY&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig&index=7)
   - [Video 11.8: Video Effects with Seriously.js](https://www.youtube.com/watch?v=jdKep6jo7b0&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig&index=8)
 
+---
+
+## Week 9 Video
+
 **Resources:**
 
-- [Week 9 syllabus resources](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/02_pixels.md)
-- [Sketch collection for Week 9](https://editor.p5js.org/jht1493/collections/4fE4Q_kUE)
+- week 8:
+
+  - [Week 8 syllabus resources](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/01_pixels.md)
+  - [Week 8 sketches](https://editor.p5js.org/jht1493/collections/XKr_AXpaT)
+
+-
+- week 9:
+
+  - [Week 9 syllabus resources](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/02_pixels.md)
+  - [Week 9 sketches](https://editor.p5js.org/jht1493/collections/4fE4Q_kUE)
+
+-
+- machine learning algorithms:
+  - [Video 0.1 Beginner's Guide to Machine Learning with ml5.js](https://thecodingtrain.com/tracks/ml5js-beginners-guide) ~24min
+  - [Video 7.1 ml5.js: Pose Estimation with PoseNet](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/7-posenet/1-finding-keypoints) ~15min
+
+### [Week 9 Slides](https://docs.google.com/presentation/d/1iskD7v9ZaoHdVCsONouTOP14USa2IhgB3-HGRQMklZc/edit#slide=id.g15450b93497_0_0)
+
+### Assignment due the night before our next class:
+
+- CREATE/EXPLORE • Create a sketch that manipulates a video in either time or color. Use the camera or a movie file. Create a blog post documenting your work.
