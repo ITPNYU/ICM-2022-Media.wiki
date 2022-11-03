@@ -31,7 +31,7 @@
    * Sophie -- [Blog](https://obsidian-coelurus-1a1.notion.site/Week-9-2d7bd37359034b848723f1c11e45395d), [Pointillism with pixel ](https://editor.p5js.org/sophiehjlee/sketches/SK1ZW_OD1) with Nakyung and Kota
    * Maryia and Bosung --[Blog-Maryia](https://wp.nyu.edu/mary_mark/2022/11/03/week-8-color-rain/), [Blog-Bosung](https://bosungdesigns.com/ICM-week-8), [link for experience](https://editor.p5js.org/mary-mark/full/wtYCEKEqB)
    * Yuxuan -- with Elif [Blog](https://yuxuanqi.notion.site/Week-9-Pixels-9c57e618bb1542a5bbb169803718a070), [Pixel Manipulation](https://editor.p5js.org/yuxuanqi9817/full/NgUB3noy-)
-   * Maria, partnered with [Sarah](https://www.notion.so/Mural-e9ac881fb35349ea9c4677e8e1e7b38a) -- [Pixel project](https://editor.p5js.org/mpm9038/sketches/n49D1vRbt),[Art within Art : Pixel Designs](https://mpm9038.wixsite.com/maria-s-creative-sui/post/art-within-art-pixel-designs) 
+   * Maria, partnered with [Sarah](https://www.notion.so/Mural-e9ac881fb35349ea9c4677e8e1e7b38a) -- [Pixel project](https://editor.p5js.org/moksje/sketches/ONJd36wmV),[Art within Art : Pixel Designs](https://mpm9038.wixsite.com/maria-s-creative-sui/post/art-within-art-pixel-designs) 
    * Zoe -- [Blog](https://zoemargolis.notion.site/Week-9-ff890027bf9c42e481c71ccdd36d2baa), [VidPxlSktch](https://editor.p5js.org/zoemargolis/full/Szy1W3RvX)
    * Tom -- [blog - self portrait](https://www.notion.so/tomxia/Pixels-Self-Portrait-d5779a69657443c28af1a66cbe729bf1), [code](https://editor.p5js.org/TomXia/sketches/MdtUGlxVS)
 
