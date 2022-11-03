@@ -28,7 +28,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
    * Elif -- [Blog](https://zelifergin.cargo.site/admin/28478697), [Pixel Manipulation] with Yuxuan (https://editor.p5js.org/yuxuanqi9817/full/NgUB3noy-) 
-   * Sophie -- [Blog](https://obsidian-coelurus-1a1.notion.site/Week-9-2d7bd37359034b848723f1c11e45395d), [Pointillism with pixel ](https://editor.p5js.org/sophiehjlee/sketches/SK1ZW_OD1) with Nakyung and Kota
+   * Sophie -- [Blog](https://obsidian-coelurus-1a1.notion.site/Week-9-2d7bd37359034b848723f1c11e45395d), [Pointillism with pixel ](https://editor.p5js.org/sophiehjlee/full/SK1ZW_OD1)) with Nakyung and Kota
    * Maryia and Bosung --[Blog-Maryia](https://wp.nyu.edu/mary_mark/2022/11/03/week-8-color-rain/), [Blog-Bosung](https://bosungdesigns.com/ICM-week-8), [link for experience](https://editor.p5js.org/mary-mark/full/wtYCEKEqB)
    * Yuxuan -- with Elif [Blog](https://yuxuanqi.notion.site/Week-9-Pixels-9c57e618bb1542a5bbb169803718a070), [Pixel Manipulation](https://editor.p5js.org/yuxuanqi9817/full/NgUB3noy-)
    * Maria, partnered with [Sarah](https://www.notion.so/Mural-e9ac881fb35349ea9c4677e8e1e7b38a) -- [Pixel project](https://editor.p5js.org/moksje/full/ONJd36wmV),[Art within Art : Pixel Designs](https://mpm9038.wixsite.com/maria-s-creative-sui/post/art-within-art-pixel-designs) 
