@@ -29,7 +29,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
 * Alina + Becky + Simran [Kandinsky+Munk](https://www.notion.so/ICM-Kandinsky-Munk-5e13c1ada07f40e995bfd08d3179aeb4), [Sketch](https://editor.p5js.org/AliG3386/sketches/rHL_qaQgV)
-* Peter + Briana [waves](https://wp.nyu.edu/peterzhang_itpblog/wp-admin/post.php?post=1142&action=edit), [Sketch](https://editor.p5js.org/peterzhn/full/TtmDi81G1)
+* Peter + Briana [waves](https://bingnaa.notion.site/p5-pixels-9be52f08d6f748058874d93dd385692d), [Sketch](https://editor.p5js.org/peterzhn/full/TtmDi81G1)
 
 # Week 8
 * RESOURCES FROM CLASS:
