@@ -28,6 +28,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
    * Elif -- [Blog](https://zelifergin.cargo.site/admin/28478697), [Pixel Manipulation] with Yuxuan (https://editor.p5js.org/yuxuanqi9817/full/NgUB3noy-) 
+   * Sophie -- [Blog](https://obsidian-coelurus-1a1.notion.site/Week-9-2d7bd37359034b848723f1c11e45395d), [Pointillism with pixel ](https://editor.p5js.org/sophiehjlee/sketches/SK1ZW_OD1) with Nakyung and Kota
 
 ***
 
