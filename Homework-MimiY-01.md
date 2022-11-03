@@ -31,6 +31,7 @@
    * Sophie -- [Blog](https://obsidian-coelurus-1a1.notion.site/Week-9-2d7bd37359034b848723f1c11e45395d), [Pointillism with pixel ](https://editor.p5js.org/sophiehjlee/sketches/SK1ZW_OD1) with Nakyung and Kota
 * Maryia and Bosung --[Blog-Maryia](https://wp.nyu.edu/mary_mark/2022/11/03/week-8-color-rain/), [Blog-Bosung](https://bosungdesigns.com/ICM-week-8), [link for experience](https://editor.p5js.org/mary-mark/full/wtYCEKEqB)
 * Yuxuan -- with Elif [Blog](https://yuxuanqi.notion.site/Week-9-Pixels-9c57e618bb1542a5bbb169803718a070), [Pixel Manipulation](https://editor.p5js.org/yuxuanqi9817/full/NgUB3noy-)
+* Maria, partnered with Sarah -- [Pixel project](https://editor.p5js.org/mpm9038/sketches/n49D1vRbt),[Art within Art : Pixel Designs]
 
 ***
 
