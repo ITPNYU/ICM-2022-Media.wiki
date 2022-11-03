@@ -27,6 +27,7 @@
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
+   * Elif -- [Blog](https://zelifergin.cargo.site/admin/28478697), [Pixel Manipulation] with Yuxuan (https://editor.p5js.org/yuxuanqi9817/full/NgUB3noy-) 
 
 ***
 
