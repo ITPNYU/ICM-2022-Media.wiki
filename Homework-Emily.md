@@ -26,6 +26,7 @@
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
+   * César Loayza -- [Is the inside of my head this messed up?](https://doyouthinkimloco.notion.site/Is-the-inside-of-my-head-this-messed-up-Week-9-cbde2ada83e24021b533ca510a617d96), [It's Paprika](https://editor.p5js.org/prmtivo/sketches/zdx62UuuQ)
 
 ***
 
