@@ -28,7 +28,7 @@
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
-* Alina + Becky + Simran [Kandinsky + Munk blog] (https://www.notion.so/ICM-Kandinsky-Munk-5e13c1ada07f40e995bfd08d3179aeb4), [Sketch] (https://editor.p5js.org/AliG3386/sketches/rHL_qaQgV)
+* Alina + Becky + Simran [Kandinsky+Munk](https://www.notion.so/ICM-Kandinsky-Munk-5e13c1ada07f40e995bfd08d3179aeb4), [Sketch](https://editor.p5js.org/AliG3386/sketches/rHL_qaQgV)
 # Week 8
 * RESOURCES FROM CLASS:
    - [Pixels Part 1](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/01_pixels.md)
