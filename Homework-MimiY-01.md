@@ -33,6 +33,7 @@
    * Yuxuan -- with Elif [Blog](https://yuxuanqi.notion.site/Week-9-Pixels-9c57e618bb1542a5bbb169803718a070), [Pixel Manipulation](https://editor.p5js.org/yuxuanqi9817/full/NgUB3noy-)
    * Maria, partnered with Sarah -- [Pixel project](https://editor.p5js.org/mpm9038/sketches/n49D1vRbt),[Art within Art : Pixel Designs](https://mpm9038.wixsite.com/maria-s-creative-sui/post/art-within-art-pixel-designs)
    * Zoe -- [Blog](https://zoemargolis.notion.site/Week-9-ff890027bf9c42e481c71ccdd36d2baa), [VidPxlSktch](https://editor.p5js.org/zoemargolis/full/Szy1W3RvX)
+   * Tom [blog - self portrait](https://www.notion.so/tomxia/Pixels-Self-Portrait-d5779a69657443c28af1a66cbe729bf1), [code](https://editor.p5js.org/TomXia/sketches/MdtUGlxVS)
 
 ***
 
