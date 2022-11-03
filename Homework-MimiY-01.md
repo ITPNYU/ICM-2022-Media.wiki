@@ -1,3 +1,33 @@
+## Week 10
+* RESOURCES FROM CLASS:
+   - [Sound Part 1](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/03_sound.md)
+   - [DO RE MI FA SOL LA TI DO: Scale Ratios](https://docs.google.com/spreadsheets/d/1vvCbnM04wK5RnJKnqWeEB-JNA9OJJilBbvRWvrpW_pg/edit?usp=sharing)
+   - [p5.SoundFile](https://editor.p5js.org/icm4.0/sketches/8WJe40eTh)
+   - [Mic p5.FFT()](https://editor.p5js.org/icm4.0/sketches/Xs5E9gPoG)
+   - [Interactive p5.Oscillator() - Hearing Test](https://editor.p5js.org/icm4.0/sketches/cc1d9pqXA)
+   - [Oscillator: Outerspace v. In The Woods](https://editor.p5js.org/icm4.0/sketches/2RUsbuNNo)
+   - Video / Listening Examples
+      - [Do-A-Deer](https://www.youtube.com/watch?v=drnBMAEA3AM)
+
+
+* DO:
+   - [Complete this worksheet](https://docs.google.com/document/d/1gKLOqgHYOLEJ76MlJCpXXYxO_F7_R7voMdsT3ILLA-0/edit?usp=sharing).
+   - [Train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and [upload it here](https://drive.google.com/drive/folders/1XEZv6H7B0r8Pt-SH2zqWRkQ9lSbvJLDe?usp=sharing).
+   - Work in pairs. Due in 2 weeks. Create a 30-60s sound composition. No visuals. Just sound.
+      - What parameters of sound are you working with? Texture, rhythm, melody, something else?
+      - Prepare 1-3 words to describe the sound. 
+      - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+
+* READ AND WATCH:
+   * [The Science of Pop Music](https://www.dailymotion.com/video/x6fsdpg) | [Transcript](https://subsaga.com/bbc/documentaries/music/2017/the-secret-science-of-pop.html)
+      * While you watch, extract the parameters of a pop hit. What are the key ingredients?
+   * [Solfege Tutorial](https://www.jonbjorkmusic.com/tutorials) | [Video](https://www.youtube.com/watch?v=mEopSLv5oas)
+   * [Signing, Singing, Speaking: How Language Evolved](https://www.npr.org/templates/story/story.php?storyId=129155123)
+   * [Why repeating words sound like music to your brain](https://www.theverge.com/2018/6/8/17443170/repeating-words-sound-to-song-auditory-illusion) - Focus on the last example: "But they sometimes behave so strangely."
+   * Introduction to the noise() function: [Tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w) | [Reference](https://p5js.org/reference/#/p5/noise)
+
+***
+
 # Week 9
 
 * RESOURCES FROM CLASS:
@@ -64,30 +94,3 @@
 
 ***
 
-## Week 10
-* RESOURCES FROM CLASS:
-   - [Sound Part 1](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/03_sound.md)
-   - [DO RE MI FA SOL LA TI DO: Scale Ratios](https://docs.google.com/spreadsheets/d/1vvCbnM04wK5RnJKnqWeEB-JNA9OJJilBbvRWvrpW_pg/edit?usp=sharing)
-   - [p5.SoundFile](https://editor.p5js.org/icm4.0/sketches/8WJe40eTh)
-   - [Mic p5.FFT()](https://editor.p5js.org/icm4.0/sketches/Xs5E9gPoG)
-   - [Interactive p5.Oscillator() - Hearing Test](https://editor.p5js.org/icm4.0/sketches/cc1d9pqXA)
-   - [Oscillator: Outerspace v. In The Woods](https://editor.p5js.org/icm4.0/sketches/2RUsbuNNo)
-   - Video / Listening Examples
-      - [Do-A-Deer](https://www.youtube.com/watch?v=drnBMAEA3AM)
-
-
-* DO:
-   - [Complete this worksheet](https://docs.google.com/document/d/1gKLOqgHYOLEJ76MlJCpXXYxO_F7_R7voMdsT3ILLA-0/edit?usp=sharing).
-   - [Train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and [upload it here](https://drive.google.com/drive/folders/1XEZv6H7B0r8Pt-SH2zqWRkQ9lSbvJLDe?usp=sharing).
-   - Work in pairs. Due in 2 weeks. Create a 30-60s sound composition. No visuals. Just sound.
-      - What parameters of sound are you working with? Texture, rhythm, melody, something else?
-      - Prepare 1-3 words to describe the sound. 
-      - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
-
-* READ AND WATCH:
-   * [The Science of Pop Music](https://www.dailymotion.com/video/x6fsdpg) | [Transcript](https://subsaga.com/bbc/documentaries/music/2017/the-secret-science-of-pop.html)
-      * While you watch, extract the parameters of a pop hit. What are the key ingredients?
-   * [Solfege Tutorial](https://www.jonbjorkmusic.com/tutorials) | [Video](https://www.youtube.com/watch?v=mEopSLv5oas)
-   * [Signing, Singing, Speaking: How Language Evolved](https://www.npr.org/templates/story/story.php?storyId=129155123)
-   * [Why repeating words sound like music to your brain](https://www.theverge.com/2018/6/8/17443170/repeating-words-sound-to-song-auditory-illusion) - Focus on the last example: "But they sometimes behave so strangely."
-   * Introduction to the noise() function: [Tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w) | [Reference](https://p5js.org/reference/#/p5/noise)
