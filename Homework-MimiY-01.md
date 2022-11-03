@@ -91,3 +91,26 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
    * Elif -- [Blog](https://zelifergin.cargo.site/admin/28478697), [Pixel Manipulation] with Yuxuan (https://editor.p5js.org/yuxuanqi9817/full/NgUB3noy-) 
+
+
+***
+
+## Week 10
+* RESOURCES FROM CLASS:
+   - [Sound Part 1](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/03_sound.md)
+
+* DO:
+   - [Complete this worksheet](https://docs.google.com/document/d/1gKLOqgHYOLEJ76MlJCpXXYxO_F7_R7voMdsT3ILLA-0/edit?usp=sharing).
+   - [Train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and [upload it here](https://drive.google.com/drive/folders/1XEZv6H7B0r8Pt-SH2zqWRkQ9lSbvJLDe?usp=sharing).
+   - Work in pairs. Due in 2 weeks. Create a 30-60s sound composition. No visuals. Just sound.
+      - What parameters of sound are you working with? Texture, rhythm, melody, something else?
+      - Prepare 1-3 words to describe the sound. 
+      - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+
+* READ AND WATCH:
+   * [The Science of Pop Music](https://www.dailymotion.com/video/x6fsdpg) | [Transcript](https://subsaga.com/bbc/documentaries/music/2017/the-secret-science-of-pop.html)
+      * While you watch, extract the parameters of a pop hit. What are the key ingredients?
+   * [Solfege Tutorial](https://www.jonbjorkmusic.com/tutorials) | [Video](https://www.youtube.com/watch?v=mEopSLv5oas)
+   * [Signing, Singing, Speaking: How Language Evolved](https://www.npr.org/templates/story/story.php?storyId=129155123)
+   * [Why repeating words sound like music to your brain](https://www.theverge.com/2018/6/8/17443170/repeating-words-sound-to-song-auditory-illusion) - Focus on the last example: "But they sometimes behave so strangely."
+   * Introduction to the noise() function: [Tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w) | [Reference](https://p5js.org/reference/#/p5/noise)
