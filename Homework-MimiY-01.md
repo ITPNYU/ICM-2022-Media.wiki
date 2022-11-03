@@ -34,7 +34,7 @@
    * Maria, partnered with [Sarah](https://www.notion.so/Mural-e9ac881fb35349ea9c4677e8e1e7b38a) -- [Pixel project](https://editor.p5js.org/moksje/full/ONJd36wmV),[Art within Art : Pixel Designs](https://mpm9038.wixsite.com/maria-s-creative-sui/post/art-within-art-pixel-designs) 
    * Zoe -- [Blog](https://zoemargolis.notion.site/Week-9-ff890027bf9c42e481c71ccdd36d2baa), [VidPxlSktch](https://editor.p5js.org/zoemargolis/full/Szy1W3RvX)
    * Tom -- [blog - self portrait](https://www.notion.so/tomxia/Pixels-Self-Portrait-d5779a69657443c28af1a66cbe729bf1), [code](https://editor.p5js.org/TomXia/sketches/MdtUGlxVS)
-* Han -- [Blog](https://hanblog.cargo.site/documentation-08-2), [Sketch](https://editor.p5js.org/hz1805/full/uAJubYdrb)
+* Han -- with Lisa[Blog](https://hanblog.cargo.site/documentation-08-2), [Strokes of Waves](https://editor.p5js.org/hz1805/full/uAJubYdrb) 
 
 
 ***
