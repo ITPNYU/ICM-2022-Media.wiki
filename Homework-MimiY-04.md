@@ -32,7 +32,7 @@
 * Peter + Briana [waves](https://bingnaa.notion.site/p5-pixels-9be52f08d6f748058874d93dd385692d), [Sketch](https://editor.p5js.org/peterzhn/full/TtmDi81G1)
 * Anvay + Levitia -- [Blog](https://lvtss.notion.site/Week-9-Pixels-Group-Assignment-097fbad0b9f24ecb8b564f5e49f35611), [Sketch](https://editor.p5js.org/lvtss/full/nBgE9obqv)
 * Dongxu + Lan -- [Blog](https://wp.nyu.edu/tischschoolofthearts-dx444_icm_documentation/2022/11/04/dongxus-icm-documentation_006/)
-[Sketch](https://editor.p5js.org/yichun/sketches/yBM_wAtiD)
+[Sketch](https://editor.p5js.org/yichun/sketches/yBM_wAtiD)[FullScreen](https://editor.p5js.org/yichun/full/yBM_wAtiD)
 * Dipika + Bingrui -- [blog](https://www.notion.so/dipikatitus/Blog-Manipulating-Pixels-dc0c2be356a24155855abb18fd0ede88) [sketch1](https://editor.p5js.org/dipikatitus/full/BasEbVgo_)[sketch2](https://editor.p5js.org/ruiruifane/sketches/H4oGfgesk)
 
 # Week 8
