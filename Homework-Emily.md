@@ -31,7 +31,9 @@
    * Daniel Wai -- [Blog - “Working with pixels”;](https://rough-buffer-c0b.notion.site/Working-with-pixels-e0797a629f924703adc04ca24effb4a1) [Space](https://editor.p5js.org/DanNoblem/full/OP-oKp40U)
    * Austen Li -- [Blog](https://yl5661.wordpress.com/2022/11/03/pixels-pixels/), [Grab a Flower](https://editor.p5js.org/austenoooo/full/oDiEjbftE)
    * Dre Jácome - [Water Reflection](https://drebaebae.wordpress.com/2022/11/04/water-reflection/)
+   * Michelle Ma - [Dance(II)](https://editor.p5js.org/mma1226/sketches/kPz0hGQnI), [Splash](https://editor.p5js.org/mma1226/sketches/giu57ZPFv)
 ***
+  
 
 # Week 8
 * RESOURCES FROM CLASS:
