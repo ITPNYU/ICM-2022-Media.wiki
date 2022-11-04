@@ -29,6 +29,7 @@
    * César Loayza -- [Is the inside of my head this messed up?](https://doyouthinkimloco.notion.site/Is-the-inside-of-my-head-this-messed-up-Week-9-cbde2ada83e24021b533ca510a617d96), [It's Paprika](https://editor.p5js.org/prmtivo/sketches/zdx62UuuQ)
    * Lang Qin -- [Blog- It's Paprika](https://wp.nyu.edu/langq/week-9-its-paprika/)
    * Daniel Wai -- [Blog - “Working with pixels”;](https://rough-buffer-c0b.notion.site/Working-with-pixels-e0797a629f924703adc04ca24effb4a1) [Space](https://editor.p5js.org/DanNoblem/full/OP-oKp40U)
+   * Austen Li -- [Blog](https://yl5661.wordpress.com/2022/11/03/pixels-pixels/), [Grab a Flower](https://editor.p5js.org/austenoooo/full/oDiEjbftE)
 ***
 
 # Week 8
