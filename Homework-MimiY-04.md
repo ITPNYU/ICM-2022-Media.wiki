@@ -34,6 +34,7 @@
 * Dongxu + Lan -- [Blog](https://wp.nyu.edu/tischschoolofthearts-dx444_icm_documentation/2022/11/04/dongxus-icm-documentation_006/)
 [Sketch](https://editor.p5js.org/yichun/sketches/yBM_wAtiD),[FullScreen](https://editor.p5js.org/yichun/full/yBM_wAtiD)
 * Dipika + Bingrui -- [blog](https://www.notion.so/dipikatitus/Blog-Manipulating-Pixels-dc0c2be356a24155855abb18fd0ede88) [sketch1](https://editor.p5js.org/dipikatitus/full/BasEbVgo_)[sketch2](https://editor.p5js.org/ruiruifane/sketches/H4oGfgesk)
+* Yuke + Elodie -- [Blog](https://www.notion.so/week-9-color-38ba3e4708d64db19b58211f1c6f5bab), [Fullscreen](https://editor.p5js.org/elodie33/full/g6vjH9YZ_), [Video](https://www.youtube.com/watch?v=rB7sroVs-wM)
 
 # Week 8
 * RESOURCES FROM CLASS:
