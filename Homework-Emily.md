@@ -32,6 +32,7 @@
    * Austen Li -- [Blog](https://yl5661.wordpress.com/2022/11/03/pixels-pixels/), [Grab a Flower](https://editor.p5js.org/austenoooo/full/oDiEjbftE)
    * Dre Jácome - [Water Reflection](https://drebaebae.wordpress.com/2022/11/04/water-reflection/)
    * Michelle Ma - [Dance(II)](https://editor.p5js.org/mma1226/sketches/kPz0hGQnI), [Splash](https://editor.p5js.org/mma1226/sketches/giu57ZPFv)
+   * Zichen Yuan - [Emoji Mosaic Filter](https://editor.p5js.org/zichen-oliver-yuan/sketches/iRzSkbFR7)
 
 ***
   
