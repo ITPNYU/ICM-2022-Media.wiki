@@ -33,7 +33,7 @@
 * Anvay + Levitia -- [Blog](https://lvtss.notion.site/Week-9-Pixels-Group-Assignment-097fbad0b9f24ecb8b564f5e49f35611), [Sketch](https://editor.p5js.org/lvtss/full/nBgE9obqv)
 * Dongxu + Lan -- [Blog](https://wp.nyu.edu/tischschoolofthearts-dx444_icm_documentation/2022/11/04/dongxus-icm-documentation_006/)
 [Sketch](https://editor.p5js.org/yichun/sketches/yBM_wAtiD)
-* Dipika + Bingrui -- [blog](https://www.notion.so/ICM-pixels-aa5dd83b8fea4627a8fdaabf67c62b48) [sketch1](https://editor.p5js.org/dipikatitus/full/BasEbVgo_)[sketch2](https://editor.p5js.org/ruiruifane/sketches/H4oGfgesk)
+* Dipika + Bingrui -- https://www.notion.so/dipikatitus/Blog-Manipulating-Pixels-dc0c2be356a24155855abb18fd0ede88 [sketch1](https://editor.p5js.org/dipikatitus/full/BasEbVgo_)[sketch2](https://editor.p5js.org/ruiruifane/sketches/H4oGfgesk)
 
 # Week 8
 * RESOURCES FROM CLASS:
