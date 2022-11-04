@@ -1,3 +1,25 @@
+## Week 10
+* RESOURCES FROM CLASS:
+   - [Sound Part 1](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/03_sound.md)
+   - [DO RE MI FA SOL LA TI DO: Scale Ratios](https://docs.google.com/spreadsheets/d/1vvCbnM04wK5RnJKnqWeEB-JNA9OJJilBbvRWvrpW_pg/edit?usp=sharing)
+   - [p5.SoundFile](https://editor.p5js.org/icm4.0/sketches/8WJe40eTh)
+   - [Mic p5.FFT()](https://editor.p5js.org/icm4.0/sketches/Xs5E9gPoG)
+   - [Interactive p5.Oscillator() - Hearing Test](https://editor.p5js.org/icm4.0/sketches/cc1d9pqXA)
+   - [Oscillator: Outerspace v. In The Woods](https://editor.p5js.org/icm4.0/sketches/2RUsbuNNo)
+   - Video / Listening Examples
+      - [Do-A-Deer](https://www.youtube.com/watch?v=drnBMAEA3AM)
+
+
+* DO:
+   - [Complete this worksheet](https://docs.google.com/document/d/1gKLOqgHYOLEJ76MlJCpXXYxO_F7_R7voMdsT3ILLA-0/edit?usp=sharing).
+   - [Train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and [upload it here](https://drive.google.com/drive/folders/1XEZv6H7B0r8Pt-SH2zqWRkQ9lSbvJLDe?usp=sharing).
+   - Work in pairs. Due in 2 weeks. Create a 60s sound composition. No visuals. Just sound.
+      - What parameters of sound are you working with? Texture, rhythm, melody, something else?
+      - Prepare 1-3 words to describe the sound. 
+      - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+
+***
+
 # Week 9
 
 * RESOURCES FROM CLASS:
