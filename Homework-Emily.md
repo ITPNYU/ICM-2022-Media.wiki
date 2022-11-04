@@ -2,7 +2,6 @@
 * RESOURCES FROM CLASS:
    - [Sound Part 1](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/03_sound.md)
    - [DO RE MI FA SOL LA TI DO: Scale Ratios](https://docs.google.com/spreadsheets/d/1vvCbnM04wK5RnJKnqWeEB-JNA9OJJilBbvRWvrpW_pg/edit?usp=sharing)
-   - [p5.SoundFile](https://editor.p5js.org/icm4.0/sketches/8WJe40eTh)
    - [Mic p5.FFT()](https://editor.p5js.org/icm4.0/sketches/Xs5E9gPoG)
    - [Interactive p5.Oscillator() - Hearing Test](https://editor.p5js.org/icm4.0/sketches/cc1d9pqXA)
    - [Oscillator: Outerspace v. In The Woods](https://editor.p5js.org/icm4.0/sketches/2RUsbuNNo)
