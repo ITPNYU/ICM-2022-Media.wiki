@@ -5,8 +5,6 @@
    - [Mic p5.FFT()](https://editor.p5js.org/icm4.0/sketches/Xs5E9gPoG)
    - [Interactive p5.Oscillator() - Hearing Test](https://editor.p5js.org/icm4.0/sketches/cc1d9pqXA)
    - [Oscillator: Outerspace v. In The Woods](https://editor.p5js.org/icm4.0/sketches/2RUsbuNNo)
-   - Video / Listening Examples
-      - [Do-A-Deer](https://www.youtube.com/watch?v=drnBMAEA3AM)
 
 
 * DO:
