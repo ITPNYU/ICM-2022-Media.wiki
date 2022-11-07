@@ -10,7 +10,7 @@
 
 
 * DO:
-   - [Complete this worksheet](https://docs.google.com/document/d/1gKLOqgHYOLEJ76MlJCpXXYxO_F7_R7voMdsT3ILLA-0/edit?usp=sharing).
+   - [Complete this worksheet](https://docs.google.com/document/d/1FpbBMkkbeewSfDsQqpK49ST-YeMwmepX999tq5vJZfE/edit).
    - [Train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and [upload it here](https://drive.google.com/drive/folders/1XEZv6H7B0r8Pt-SH2zqWRkQ9lSbvJLDe?usp=sharing).
    - Work in pairs. Due in 2 weeks. Create a 60s sound composition. No visuals. Just sound.
       - What parameters of sound are you working with? Texture, rhythm, melody, something else?
