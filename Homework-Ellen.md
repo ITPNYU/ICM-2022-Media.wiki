@@ -10,7 +10,7 @@
 ## Contents
 - [About Our Course](https://github.com/ITPNYU/ICM-2022-Media/wiki/Homework-Ellen/#about-our-course)
 - [Week 8 • Nov 1 • Images, Pixels, Color](https://github.com/ITPNYU/ICM-2022-Media/wiki/Homework-Ellen#week-8--nov-1--images-pixels-color)
-- Week 9 • Nov 8 • Video and Body Point Estimation
+- [Week 9 • Nov 8 • Video and Body Point Estimation](https://github.com/ITPNYU/ICM-2022-Media/wiki/Homework-Ellen/#week-9--nov-8--video-and-body-point-estimation)
 - Week 10 • Nov 15 • Sound
 - Week 11 • Nov 22 • Text and Data
 - Week 12 • Nov 29 • Final Project Proposals 
@@ -117,3 +117,86 @@ Hsin-Chien Huang](https://www.youtube.com/watch?v=AvHYZO3yKD4)
     - Coding Train video [Teachable Machine: Images and Snake](https://codingtrain.github.io/website-archive/TeachableMachine/) ~30min
     - [A visual and intuitive understanding of deep learning from Octavio Good](https://www.youtube.com/watch?v=Oqm9vsf_hvU) (0:00 - 9:40) ~10min
     - (OPTIONAL) [Videos 11.2, 11.4 - 11.7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) on video photobooths, pixel mirrors, painting with pixels, and slit-scan video ~1hr 20min
+
+## Week 9 • Nov 8 • Video and Body Point Estimation
+### In class:
+- Share our homework
+- Color functions and HSB mode
+- Video files
+- Working locally with VS Code
+- Webcam 
+- Body point estimation with [PoseNet](https://learn.ml5js.org/#/reference/posenet), [Handpose](https://learn.ml5js.org/#/reference/handpose), and [Facemesh](https://learn.ml5js.org/#/reference/facemesh)
+- Related projects
+
+### Examples:
+- Syllabus resources
+    - [Pixels as data](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/01_pixels.md)
+    - [Manipulating pixel data](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/02_pixels.md)
+- Media resources
+    - [Supported media type and formats](https://developer.mozilla.org/en-US/docs/Web/Media/Formats)
+    - [Videvo](https://www.videvo.net) | [Videezy](https://www.videezy.com/) or your own
+    - Option to downsize video files: [VLC](https://www.videolan.org/vlc/index.html) (free) > File > Convert / Stream > Customize > Video codec
+- p5 examples
+    - [Color functions](https://editor.p5js.org/enickles/sketches/JNfiMOB8z)
+    - [Mapping across HSB](https://editor.p5js.org/enickles/sketches/MF70D697-)
+    - [Simple palette generator](https://editor.p5js.org/enickles/sketches/1byXTzDzl)
+    - [Computational color](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
+    - [Video file basics](https://editor.p5js.org/enickles/sketches/rNoNx80r4)
+    - [Video pixel regions with `get()` and `copy()`](https://editor.p5js.org/enickles/sketches/va5ljjMst)
+    - [Pixelated video](https://editor.p5js.org/enickles/sketches/mqmCxtBiV)
+    - [Webcam basics](https://editor.p5js.org/enickles/sketches/F8VM4M9Nu)
+    - [Webcam rotate](https://editor.p5js.org/enickles/sketches/VHa5vPDij)
+    - [Webcam rainbow grid](https://editor.p5js.org/enickles/sketches/Bmbu_PyxD)
+    - [Webcam pixel array](https://editor.p5js.org/enickles/sketches/PqcAv-OBP)
+    - [PoseNet basics](https://editor.p5js.org/enickles/sketches/E7SQuXX16) 
+    - [PoseNet draw with keypoint](https://editor.p5js.org/enickles/sketches/Is08xuF1z)
+    - [PoseNet skeleton](https://editor.p5js.org/enickles/sketches/he44RQzDE)
+    - [Handpose](https://editor.p5js.org/enickles/sketches/GhXzVqQ8i)
+    - [Facemesh](https://editor.p5js.org/enickles/sketches/VCDZZGGOQ)
+- Work locally with Visual Studio Code (VS Code)
+  - All uploaded media files to the p5 web editor, must be < 5MB
+  - For working with media files that are > 5MB, use a local text editor. There are many options! VS Code provides several p5 add-ons to get started quickly.
+  - PART 1: Set up VS Code 
+    1. Download and install [VS Code](https://code.visualstudio.com/download) (not the full Visual Studio suite)
+    2. Once installed, click on the Extensions icon from the left sidebar menu and search for: p5.vscode by Sam Lavigne
+  - PART 2: Create a p5 project
+    1. Open the Command Palette (with command-shift-p on Mac, or ctrl-shift-p on Windows) and then start typing and select "Create p5.js Project".
+    2. Select “New Folder” to create a folder in which to put your project’s files, and then click, “Open”
+    3. Drag your media files into your new project folder.
+    4. Start coding on the sketch.js file. Make sure to save as you go!
+    5. Click "Go Live" in the bottom status bar to open your sketch in a browser. If you don’t see “Go Live”, click on the port number (something like Port : 5500) to dispose of the local server on your computer, and then start a new one by clicking “Go Live”. A browser window should open with your project. 
+    6. Return to VS Code to change code. Save the file before reloading the browser window to see the updates.
+    7. Open your browser’s Console to see any error messages:
+        - Chrome: View > Developer > JavaScript Console
+        - Firefox: Tools > Browser Tools > Web Developer Tools > “Console” tab
+-  Related projects
+    - [Doppelgänger by NUUM Collective](https://nuum.co/project/doppelganger)
+    - [Online Live Performance (OLP) by Yuguang Zhang and Nuntinee Tansrisakul](https://www.ygzhang.com/online-live-performance.html)
+    - [Coding Traing Videos on video photobooths, pixel mirrors, painting with pixels, and slit-scan video](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
+    - [p5VideoKit - a dashboard for mixing video in the browser by John Henry Thompson](https://github.com/jht1493/p5VideoKit) 
+    - [Flickering Existence by Liu Chang](http://www.liuchang.work/#/flickering-existence/)
+    - [Interactive Art Works by Danny Rozin](http://www.smoothware.com/danny/)
+    - [Más Que la Cara by Zach Lieberman](https://zachlieberman.medium.com/m%C3%A1s-que-la-cara-overview-48331a0202c0)
+    - [Aspire Mirror by Joy Buolamwini](https://medium.com/mit-media-lab/incoding-in-the-beginning-4e2a5c51a45d)
+    - [Maya Man PoseNet Sketchbook](https://googlecreativelab.github.io/posenet-sketchbook/)
+    - [Text Rain by Romy Achituv & Camille Utterback](http://camilleutterback.com/projects/text-rain/)
+    - [Body, Movement, Language: AI Sketches With Bill T. Jones](https://experiments.withgoogle.com/billtjonesai)
+    - [Pose estimation examples listed on TensorFlow.org](https://www.tensorflow.org/lite/examples/pose_estimation/overview#further_reading_and_resources)  (scroll down)
+    - [Charlie Gerard Qua*run*tine](https://charliegerard.dev/project/quaruntine) and [Beat pose](https://charliegerard.dev/project/beat-pose/) 
+    - [Vibert Thio ITP Web Olympic](https://vibertthio.com/web-olympic/)
+    - [Richard Yee Touch Type: Interactive Typography](https://experiments.withgoogle.com/touch-type)
+    - [Casher's Drawing with Body](http://cmuems.com/2018/60212f/casher/10/12/casher-body/)
+    - [Finger Talk by Chelsi Cocking, Lingdong Huang, and Zach Lieberman](https://www.media.mit.edu/projects/finger-talk/overview/)
+    - [AI ‘Emotion Recognition’ can’t be Trusted by James Vincent](https://www.theverge.com/2019/7/25/8929793/emotion-recognition-analysis-ai-machine-learning-facial-expression-review)
+
+
+### Assignment due the night before our next class:
+- No worksheet this week!
+- CREATE • BODY
+    - The idea this week is to center an experience around the body--yours, someone else's, or a specific audience. Choose the tools and techniques that make the most sense for the concept, keeping in mind that body point estimation extends choices for interactive design beyond the mouse and keyboard, which prioritize the hands and fingers for communication and expression in a very specific way. Some questions to start brainstorming:
+      - What are the private, public, and performative aspects of bodies? 
+      - How are bodies imagined, idealized, reflected, altered?
+      - What is the personal and cultural significance of masks for ritual, to explore identity, to hide, to frighten...
+      - In whay ways can you use the body for expressive input? Consider choices for the part(s), position, direction of movement, and [speed](https://editor.p5js.org/enickles/sketches/XEZs-YF-X).
+    - Submit on [our homework form](https://forms.gle/A8XWjVXGjZheys2j7). 
+- WATCH • [Coding Train Videos 17.1 - 17.3, 17.5 - 17.8](https://www.youtube.com/watch?v=Pn1g1wjxl_0&list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW) on sound ([code](https://github.com/CodingTrain/website/tree/main/Tutorials/P5JS/p5.js_sound)) ~90min
