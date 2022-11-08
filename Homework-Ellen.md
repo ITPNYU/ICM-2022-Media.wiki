@@ -148,11 +148,18 @@ Hsin-Chien Huang](https://www.youtube.com/watch?v=AvHYZO3yKD4)
     - [Webcam rotate](https://editor.p5js.org/enickles/sketches/VHa5vPDij)
     - [Webcam rainbow grid](https://editor.p5js.org/enickles/sketches/Bmbu_PyxD)
     - [Webcam pixel array](https://editor.p5js.org/enickles/sketches/PqcAv-OBP)
-    - [PoseNet basics](https://editor.p5js.org/enickles/sketches/E7SQuXX16) 
-    - [PoseNet draw with keypoint](https://editor.p5js.org/enickles/sketches/Is08xuF1z)
-    - [PoseNet skeleton](https://editor.p5js.org/enickles/sketches/he44RQzDE)
-    - [Handpose](https://editor.p5js.org/enickles/sketches/GhXzVqQ8i)
-    - [Facemesh](https://editor.p5js.org/enickles/sketches/VCDZZGGOQ)
+    - PoseNet
+       - [ml5 documentation](https://learn.ml5js.org/#/reference/posenet)
+       - [PoseNet basics](https://editor.p5js.org/enickles/sketches/E7SQuXX16)
+       - [PoseNet draw with keypoint](https://editor.p5js.org/enickles/sketches/Is08xuF1z)
+       - [PoseNet skeleton](https://editor.p5js.org/enickles/sketches/he44RQzDE)
+    - Handpose
+      - [ml5 documentation](https://learn.ml5js.org/#/reference/handpose)
+      - [Handpose](https://editor.p5js.org/enickles/sketches/GhXzVqQ8i)
+    - Facemesh
+      - [ml5 documentation](https://learn.ml5js.org/#/reference/facemesh)
+      - [Facemesh](https://editor.p5js.org/enickles/sketches/VCDZZGGOQ) 
+      - [keypoint diagram](https://github.com/tensorflow/tfjs-models/tree/master/face-landmarks-detection#keypoint-diagram)
 - Work locally with Visual Studio Code (VS Code)
   - All uploaded media files to the p5 web editor, must be < 5MB
   - For working with media files that are > 5MB, use a local text editor. There are many options! VS Code provides several p5 add-ons to get started quickly.
