@@ -6,8 +6,8 @@ ICM Section 07 • Meeting Tuesday 12:10PM - 2:40PM EST in Room 411
 ## Contents
 
 - [Week 8 Images](#week-8-images)
-<!--
 - [Week 9 Video](#week-9-video)
+<!--
 - [Week 10 Sound Analysis](#week-10-sound-analysis)
 - [Week 11 Sound Synthesis](#week-11-sound-synthesis)
 - [Week 12 Text Data](#week-12-text-data)
@@ -83,3 +83,33 @@ All assignments are **due the night before class**
 - [Week 9 syllabus resources](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/02_pixels.md)
 
 - [Sketch collection for Week 9](https://editor.p5js.org/jht1493/collections/4fE4Q_kUE)
+
+---
+
+## Week 9 Video
+
+**Resources:**
+
+- week 8:
+
+  - [Week 8 syllabus resources](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/01_pixels.md)
+  - [Week 8 sketches](https://editor.p5js.org/jht1493/collections/XKr_AXpaT)
+
+-
+- week 9:
+
+  - [Week 9 syllabus resources](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/02_pixels.md)
+  - [Week 9 sketches](https://editor.p5js.org/jht1493/collections/4fE4Q_kUE)
+
+-
+- machine learning algorithms:
+  - [Video 0.1 Beginner's Guide to Machine Learning with ml5.js](https://thecodingtrain.com/tracks/ml5js-beginners-guide) ~24min
+  - [Video 7.1 ml5.js: Pose Estimation with PoseNet](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/7-posenet/1-finding-keypoints) ~15min
+
+### [Week 9 Slides](https://docs.google.com/presentation/d/1ml0LiQQL4MI-4u5g2AlUAkNTpMUtQLpAj3ewVR8drKs/edit#slide=id.p)
+
+### Assignment due the night before our next class:
+
+- CREATE/EXPLORE • Create a sketch that manipulates a video in either time or color. Use the camera or a movie file. Create a blog post documenting your work.
+
+- Submit links to post and sketches [in this form](https://docs.google.com/forms/d/1_6jNX2XQW6MtVPEczykLWF0bvdo72sCCTBTXYFezu6Y/).
