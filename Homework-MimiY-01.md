@@ -94,3 +94,23 @@
 
 ***
 
+## Week 11
+* RESOURCES FROM CLASS:
+   - [Sound Part 2](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/04_sound.md)
+
+* DO:
+   - Work in pairs. Due next week. Create a 30-60s sound composition. No visuals. Just sound. 
+      - Prepare 1-3 words to describe the piece. Listen to what you've made. Adjust your words. 
+      - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+   - Random Ideas
+      - Record bits of spoken word and loop them to create music. See [SoundRecorder() Looper](https://editor.p5js.org/icm4.0/sketches/FSIOKFpR4)
+      - Use sound samples and manipulate their playback rate() to control pitch instead of the oscillator.
+      - Try implementing a different scale with different pitch ratios: [More about scales.](https://en.wikipedia.org/wiki/Scale_(music))
+      - Play with Timbre and make use of [p5 Sound's post-processing features](https://p5js.org/reference/#/libraries/p5.sound): Delay, Filter, Reverb, Convolver etc.    
+
+* READ AND WATCH:
+   - [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/05_text.md#tutorials)
+
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
+
