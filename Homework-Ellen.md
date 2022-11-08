@@ -136,12 +136,14 @@ Hsin-Chien Huang](https://www.youtube.com/watch?v=AvHYZO3yKD4)
     - [Supported media type and formats](https://developer.mozilla.org/en-US/docs/Web/Media/Formats)
     - [Videvo](https://www.videvo.net) | [Videezy](https://www.videezy.com/) or your own
     - Option to downsize video files: [VLC](https://www.videolan.org/vlc/index.html) (free) > File > Convert / Stream > Customize > Video codec
+    - [p5.MediaElement methods](https://p5js.org/reference/#/p5.MediaElement) (.play(), .stop(), .onended(), and more!)
 - p5 examples
     - [Color functions](https://editor.p5js.org/enickles/sketches/JNfiMOB8z)
     - [Mapping across HSB](https://editor.p5js.org/enickles/sketches/MF70D697-)
     - [Simple palette generator](https://editor.p5js.org/enickles/sketches/1byXTzDzl)
     - [Computational color](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
     - [Video file basics](https://editor.p5js.org/enickles/sketches/rNoNx80r4)
+    - [Video event on end](https://editor.p5js.org/enickles/sketches/ue5Q3h8i6)
     - [Video pixel regions with `get()` and `copy()`](https://editor.p5js.org/enickles/sketches/va5ljjMst)
     - [Pixelated video](https://editor.p5js.org/enickles/sketches/mqmCxtBiV)
     - [Webcam basics](https://editor.p5js.org/enickles/sketches/F8VM4M9Nu)
