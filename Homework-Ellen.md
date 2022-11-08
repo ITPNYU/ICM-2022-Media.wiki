@@ -159,7 +159,7 @@ Hsin-Chien Huang](https://www.youtube.com/watch?v=AvHYZO3yKD4)
     - Facemesh
       - [ml5 documentation](https://learn.ml5js.org/#/reference/facemesh)
       - [Facemesh](https://editor.p5js.org/enickles/sketches/VCDZZGGOQ) 
-      - [keypoint diagram](https://github.com/tensorflow/tfjs-models/tree/master/face-landmarks-detection#keypoint-diagram)
+      - [Keypoint diagram](https://github.com/tensorflow/tfjs-models/tree/master/face-landmarks-detection#keypoint-diagram)
 - Work locally with Visual Studio Code (VS Code)
   - All uploaded media files to the p5 web editor, must be < 5MB
   - For working with media files that are > 5MB, use a local text editor. There are many options! VS Code provides several p5 add-ons to get started quickly.
