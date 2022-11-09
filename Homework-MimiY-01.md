@@ -102,7 +102,8 @@
    - Work in pairs. Due next week. Create a 30-60s sound composition. No visuals. Just sound. 
       - Prepare 1-3 words to describe the piece. Listen to what you've made. Adjust your words. 
       - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
-   - Random Ideas
+   - Ideas for what you could do:
+      - Design a melody using [this process](https://www.edmprod.com/ultimate-melody-guide/) and figure out an algorithmic way to generate it.
       - Record bits of spoken word and loop them to create music. See [SoundRecorder() Looper](https://editor.p5js.org/icm4.0/sketches/FSIOKFpR4)
       - Use sound samples and manipulate their playback rate() to control pitch instead of the oscillator.
       - Try implementing a different scale with different pitch ratios: [More about scales.](https://en.wikipedia.org/wiki/Scale_(music))
