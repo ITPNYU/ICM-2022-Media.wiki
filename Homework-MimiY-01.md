@@ -98,6 +98,20 @@
 ## Week 11
 * RESOURCES FROM CLASS:
    - [Sound Part 2](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/04_sound.md)
+- Code Examples:
+      - [Melody Maker](https://editor.p5js.org/icm4.0/sketches/n8dJlFNOB)| [noise()](https://p5js.org/reference/#/p5/noise) | [noise() tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w)
+      - [Harmony Maker](https://editor.p5js.org/icm4.0/sketches/NArBLGfRM)
+      - [Modulo Drum](https://editor.p5js.org/icm4.0/sketches/FzyRXOvyy)
+      - [Loopy Drum](https://editor.p5js.org/icm4.0/sketches/_ZHgs0L2V)
+      - [Shifting pitch using playback rate](https://editor.p5js.org/icm4.0/sketches/mwnxfxQe5w)
+      - [Record and Loop Mic Samples](https://editor.p5js.org/icm4.0/sketches/8-VXVgaJO)
+   - Listening Examples
+      - [Ben Folds Composes Song for Orchestra in 10 minutes](https://www.youtube.com/watch?v=BytUY_AwTUs)
+      - [Space Odyssey 2001](https://www.youtube.com/watch?v=e-QFj59PON4)
+      - [Weightlifting](https://www.youtube.com/watch?v=8S4R8km54hs&feature=youtu.be&t=15&ab_channel=Olympic) | [Slo-mo with music](https://drive.google.com/file/d/1NIHbO7qBAcAfeoInTJ8YYEhoIG54858d/view)
+      - [O mio caro babbino](https://www.youtube.com/watch?v=RxZSP1Dc78Q&feature=youtu.be&t=50)
+      - [Drumming by Steve Reich](https://www.youtube.com/watch?v=doJk4yPwJDk&ab_channel=PDXPercussionGroup)
+      - [Les Percussions de Kouroussa](https://www.youtube.com/watch?v=BdBRuHuUhJo&ab_channel=LesPercussionsdeKouroussa)
 
 * DO:
    - Work in pairs. Due next week. Create a 30-60s sound composition. No visuals. Just sound. 
