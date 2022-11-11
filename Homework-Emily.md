@@ -1,3 +1,39 @@
+## Week 11
+* RESOURCES FROM CLASS:
+   - [Sound Part 2](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/04_sound.md)
+   - Code Examples:
+      - [Melody Maker](https://editor.p5js.org/madebyemily/sketches/ALXvyV9h_)| [noise()](https://p5js.org/reference/#/p5/noise) | [noise() tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w)
+      - [Modulo Drum](https://editor.p5js.org/icm4.0/sketches/FzyRXOvyy)
+      - [Record and Loop Mic Samples](https://editor.p5js.org/icm4.0/sketches/8-VXVgaJO)
+   - Listening Examples
+      - [What's the story?](https://open.spotify.com/track/1F9gh9ffHCCO1PwTCVclo0?si=e6cc62dee21f426c)
+      - [Thai Weightlifter X Space Odyssey](https://drive.google.com/file/d/1NIHbO7qBAcAfeoInTJ8YYEhoIG54858d/view)
+      - [Why repeating words sound like music to your brain](https://www.theverge.com/2018/6/8/17443170/repeating-words-sound-to-song-auditory-illusion)
+      - [Time Signatures](https://www.tiktok.com/@jamesagmusic/video/7132988777554824453?is_copy_url=1&is_from_webapp=v1)]
+      - [Every Time Signature](https://www.tiktok.com/@jamesagmusic/video/7132275920546680070?is_copy_url=1&is_from_webapp=v1)] – which one is your favorite?
+      - [Drumming by Steve Reich](https://www.youtube.com/watch?v=doJk4yPwJDk&ab_channel=PDXPercussionGroup)
+      - [Les Percussions de Kouroussa](https://www.youtube.com/watch?v=BdBRuHuUhJo&ab_channel=LesPercussionsdeKouroussa)
+      - [Peaux](https://www.youtube.com/watch?v=dqtFGaHcWRk&t=1920s) from Pleiades by Iannis Xenakis
+      - [The Secret Science of Pop](https://www.youtube.com/watch?v=bygncLqJdXc&ab_channel=Music%2Cetc) | [Alt](https://www.dailymotion.com/video/x6fsdpg)
+
+* DO:
+   - Work in pairs. Due next week. Create a 30-60s sound composition. No visuals. Just sound. 
+      - Prepare 1-3 words to describe the piece. Listen to what you've made. Adjust your words. 
+      - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+   - Ideas for what you could do:
+      - Design a melody using [this process](https://www.edmprod.com/ultimate-melody-guide/) and figure out an algorithmic way to generate it.
+      - Record bits of spoken word and loop them to create music. See [SoundRecorder() Looper](https://editor.p5js.org/icm4.0/sketches/FSIOKFpR4)
+      - Use sound samples and manipulate their playback rate() to control pitch instead of the oscillator.
+      - Try implementing a different scale with different pitch ratios: [More about scales.](https://en.wikipedia.org/wiki/Scale_(music))
+      - Play with Timbre and make use of [p5 Sound's post-processing features](https://p5js.org/reference/#/libraries/p5.sound): Delay, Filter, Reverb, Convolver etc.    
+
+* READ AND WATCH:
+   - [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/05_text.md#tutorials)
+
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
+
+***
 ## Week 10
 * RESOURCES FROM CLASS:
    - [Sound Part 1](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/03_sound.md)
