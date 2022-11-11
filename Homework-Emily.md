@@ -2,7 +2,7 @@
 * RESOURCES FROM CLASS:
    - [Sound Part 2](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/04_sound.md)
    - Code Examples:
-      - [Melody Maker](https://editor.p5js.org/madebyemily/sketches/ALXvyV9h_)| [noise()](https://p5js.org/reference/#/p5/noise) | [noise() tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w)
+      - [Melody Maker](https://editor.p5js.org/madebyemily/sketches/ALXvyV9h_) | [noise()](https://p5js.org/reference/#/p5/noise) | [noise() tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w)
       - [Modulo Drum](https://editor.p5js.org/icm4.0/sketches/FzyRXOvyy)
       - [Record and Loop Mic Samples](https://editor.p5js.org/icm4.0/sketches/8-VXVgaJO)
    - Listening Examples
