@@ -9,8 +9,8 @@
       - [What's the story?](https://open.spotify.com/track/1F9gh9ffHCCO1PwTCVclo0?si=e6cc62dee21f426c)
       - [Thai Weightlifter X Space Odyssey](https://drive.google.com/file/d/1NIHbO7qBAcAfeoInTJ8YYEhoIG54858d/view)
       - [Why repeating words sound like music to your brain](https://www.theverge.com/2018/6/8/17443170/repeating-words-sound-to-song-auditory-illusion)
-      - [Time Signatures](https://www.tiktok.com/@jamesagmusic/video/7132988777554824453?is_copy_url=1&is_from_webapp=v1)]
-      - [Every Time Signature](https://www.tiktok.com/@jamesagmusic/video/7132275920546680070?is_copy_url=1&is_from_webapp=v1)] – which one is your favorite?
+      - [Time Signatures](https://www.tiktok.com/@jamesagmusic/video/7132988777554824453?is_copy_url=1&is_from_webapp=v1)
+      - [Every Time Signature](https://www.tiktok.com/@jamesagmusic/video/7132275920546680070?is_copy_url=1&is_from_webapp=v1) – which one is your favorite?
       - [Drumming by Steve Reich](https://www.youtube.com/watch?v=doJk4yPwJDk&ab_channel=PDXPercussionGroup)
       - [Les Percussions de Kouroussa](https://www.youtube.com/watch?v=BdBRuHuUhJo&ab_channel=LesPercussionsdeKouroussa)
       - [Peaux](https://www.youtube.com/watch?v=dqtFGaHcWRk&t=1920s) from Pleiades by Iannis Xenakis
