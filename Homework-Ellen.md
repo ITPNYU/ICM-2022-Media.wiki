@@ -208,7 +208,7 @@ Hsin-Chien Huang](https://www.youtube.com/watch?v=AvHYZO3yKD4)
     - The idea this week is to center an experience around the body--yours, someone else's, or a specific audience. Choose the tools and techniques that make the most sense for the concept, keeping in mind that body point estimation extends choices for interactive design beyond the mouse and keyboard, which prioritize the hands and fingers for communication and expression in a very specific way. Some questions to start brainstorming:
       - What are the private, public, and performative aspects of bodies? 
       - How are bodies imagined, idealized, reflected, altered?
-      - What is the personal and cultural significance of masks for ritual, to explore identity, to hide, to frighten...
+      - What is the personal and cultural significance of masks for ritual, to explore identity, hide, entertain, frighten...
       - In whay ways can you use the body for expressive input? Consider choices for the part(s), position, direction of movement, and [speed](https://editor.p5js.org/enickles/sketches/XEZs-YF-X).
     - Submit on [our homework form](https://forms.gle/A8XWjVXGjZheys2j7). 
 - WATCH • [Coding Train Videos 17.1 - 17.3, 17.5 - 17.8](https://www.youtube.com/watch?v=Pn1g1wjxl_0&list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW) on sound ([code](https://github.com/CodingTrain/website/tree/main/Tutorials/P5JS/p5.js_sound)) ~90min
