@@ -12,7 +12,7 @@
       - [Ben Folds Composes Song for Orchestra in 10 minutes](https://www.youtube.com/watch?v=BytUY_AwTUs)
       - [Thai Weightlifter X Space Odyssey](https://drive.google.com/file/d/1NIHbO7qBAcAfeoInTJ8YYEhoIG54858d/view)
       - [It's a hard rain a gonna fallin'](https://www.youtube.com/watch?v=T5al0HmR4to)
-      - [O mio caro babbino](https://www.youtube.com/watch?v=RxZSP1Dc78Q&feature=youtu.be&t=50) | [What she's saying?](https://docs.google.com/document/d/1iaB5rMJnrqayn-6vuuCc1cOE-6gJzSIybrGEbc0lyvU/edit?usp=sharing)
+      - [O mio caro babbino](https://www.youtube.com/watch?v=RxZSP1Dc78Q&feature=youtu.be&t=50)
       - [Drumming by Steve Reich](https://www.youtube.com/watch?v=doJk4yPwJDk&ab_channel=PDXPercussionGroup)
       - [Les Percussions de Kouroussa](https://www.youtube.com/watch?v=BdBRuHuUhJo&ab_channel=LesPercussionsdeKouroussa)
 
