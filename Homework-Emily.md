@@ -3,6 +3,7 @@
 * RESOURCES FROM CLASS:
    - [Text](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/05_text.md)
    - Code Examples:
+      - [Typewriter by Character](https://editor.p5js.org/madebyemily/sketches/_uDpnTdDW)
       - [Sketch with Texts](https://editor.p5js.org/madebyemily/sketches/v6vVpykyoc)
       - Simple Markov Chain | [Explanation](https://medium.com/@alexkrameris/markov-chain-implementation-in-javascript-a698f371d66f)
 
