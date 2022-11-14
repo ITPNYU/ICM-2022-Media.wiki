@@ -1,3 +1,11 @@
+## Week 12(ish)
+
+* RESOURCES FROM CLASS:
+   - [Text](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/05_text.md)
+   - [Sketch with Texts](https://editor.p5js.org/madebyemily/sketches/v6vVpykyoc)
+
+***
+
 ## Week 11
 * RESOURCES FROM CLASS:
    - [Sound Part 2](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/04_sound.md)
