@@ -3,8 +3,12 @@
 * RESOURCES FROM CLASS:
    - [Text](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/05_text.md)
    - Code Examples:
+      - [Empty Sketch with Texts](https://editor.p5js.org/madebyemily/sketches/v6vVpykyoc)
       - [Typewriter by Character](https://editor.p5js.org/madebyemily/sketches/_uDpnTdDW)
-      - [Sketch with Texts](https://editor.p5js.org/madebyemily/sketches/v6vVpykyoc)
+      - [Typewriter by Words](https://editor.p5js.org/madebyemily/sketches/Fc6JR7V19)
+      - [Crossing Out Words](https://editor.p5js.org/madebyemily/sketches/MRLSv8t5b)
+      - [Random Text Generator](https://editor.p5js.org/madebyemily/sketches/HPJYoHqyX)
+      - [Word Counting](https://editor.p5js.org/madebyemily/sketches/tXpL1n3rd)
       - Simple Markov Chain | [Explanation](https://medium.com/@alexkrameris/markov-chain-implementation-in-javascript-a698f371d66f)
 
 ***
