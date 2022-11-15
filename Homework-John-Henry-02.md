@@ -133,6 +133,8 @@ from Ellen
 - Tools: [Audacity](https://www.audacityteam.org/) for audio editing | [media.io](https://www.media.io/) for converting media files
 - Possible inspiration: [Visualizing Music with p5.js](https://therewasaguy.github.io/p5-music-viz/) | [Patatap](https://patatap.com/) | [Typatone](https://typatone.com/) | [Singing Swan Tutorial](https://bytesizecoding.com/f/singing-swan-tutorial-using-p5js-bezier-curve-and-sound?blogcategory=p5.js) | [Chrome Music Lab](https://musiclab.chromeexperiments.com/Experiments) | [Bloom: 10 Worlds app](https://www.youtube.com/watch?v=rGAUQmfV6w4)
 
+### [Week 10 Slides](https://docs.google.com/presentation/d/1zGmpbcQV4HHMjSjELwEXALeCVALsZBrTu5YF6t7fzRo/edit#slide=id.g15450b93497_0_0)
+
 ### Assignment due the night before our next class:
 
 - CREATE/EXPLORE • Create a sketch that analyzes sound and translates it into something visual. Create a blog post documenting your work.
