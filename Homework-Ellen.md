@@ -12,7 +12,7 @@
 - [Week 8 • Nov 1 • Images, Pixels, Color](https://github.com/ITPNYU/ICM-2022-Media/wiki/Homework-Ellen#week-8--nov-1--images-pixels-color)
 - [Week 9 • Nov 8 • Video and Body Point Estimation](https://github.com/ITPNYU/ICM-2022-Media/wiki/Homework-Ellen/#week-9--nov-8--video-and-body-point-estimation)
 - [Week 10 • Nov 15 • Sound](https://github.com/ITPNYU/ICM-2022-Media/wiki/Homework-Ellen/#week-10--nov-15--sound)
-- Week 11 • Nov 22 • Text and Data
+- Week 11 • Nov 22 • Some Text, Mostly Data
 - Week 12 • Nov 29 • Final Project Proposals 
 - Week 13 • Dec 6 • Final Project User Testing
 - Week 14 • Dec 13 • Final Project Presentations
