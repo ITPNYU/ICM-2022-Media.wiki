@@ -276,7 +276,7 @@ Hsin-Chien Huang](https://www.youtube.com/watch?v=AvHYZO3yKD4)
 
 ### Assignment due the night before our next class:
 - PRACTICE • [Week 10 Worksheet](https://docs.google.com/document/d/1il_orui_XKeBnkx1J0gEaaoaQHLbECWBj5fQXC84a9Q/edit)
-- COMPOSE • Create a 30-60s sound composition. Option to work with partner. No visuals. Just sound. Some ideas to get started:
+- COMPOSE • Create a 30-60s sound composition or generative music system. Option to work with partner. No visuals. Just sound. Some ideas to get started:
     - Design a melody using [this process](https://www.edmprod.com/ultimate-melody-guide/) and figure out an algorithmic way to generate it. Or, [How Generative Music Works](https://teropa.info/loop/#/title) by Tero Parviainen.
     - Record bits of spoken word and loop them to create music. See "Record and loop" example above. [Why repeating words sound like music to your brain](https://www.theverge.com/2018/6/8/17443170/repeating-words-sound-to-song-auditory-illusion).
     - Use sound samples and manipulate their playback rate to control pitch instead of the oscillator. 
