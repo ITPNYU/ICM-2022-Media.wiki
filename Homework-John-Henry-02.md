@@ -153,7 +153,7 @@ from Ellen
 
 ### [Week 11 Slides](https://docs.google.com/presentation/d/1wngVRF05uC7KFRiCvPXP_yPOP-zd-msJS_Zs0P3ZH4A/edit#slide=id.g15450b93497_0_0)
 
-NOTE: No class next Thursday 11/23, next class 11/30
+NOTE: No class next Wednesday 11/23, next class 11/30
 
 ### Resources:
 
