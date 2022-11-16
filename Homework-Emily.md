@@ -10,6 +10,25 @@
       - [Random Text Generator](https://editor.p5js.org/madebyemily/sketches/HPJYoHqyX)
       - [Word Counting](https://editor.p5js.org/madebyemily/sketches/tXpL1n3rd)
       - Simple Markov Chain | [Explanation](https://medium.com/@alexkrameris/markov-chain-implementation-in-javascript-a698f371d66f)
+      - [Painting over a Video Feed (for Mica)](https://editor.p5js.org/madebyemily/sketches/xUNYfIjdr)
+   - Inspiration/Resources:
+      - [Spreeder](https://www.spreeder.com/app.php?intro=1)
+      - [Bionic Reading](https://www.creativebloq.com/news/bionic-reading)
+      - [Jumbled Letters](https://www.ultimatesolver.com/en/jumbled-letters)
+      - [Erasure Poems](https://www.google.com/search?q=erasure+poems&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiO1-ej0LP7AhWVK1kFHb-OBFoQ_AUoAXoECAIQAw&biw=1920&bih=944#imgrc=gkplX3e6gRkQtM)
+      - Diana Khoi Nguyen – American Poet
+      - [Project Gutenberg](https://www.gutenberg.org/) – free ebooks
+      - [The HTML Review](https://thehtml.review/)
+      - [Telescopic Text](http://basseq.com/fun/telescopictext/#)
+      - [I love it when you](https://twitter.com/hotemogf/status/1530413097818759168?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed&ref_url=notion%3A%2F%2Fwww.notion.so%2FITP-course-planning-5a2e27e5fbda43a5ae09fa811229f337)
+      - [Jazz Keys](https://jazzkeys.plan8.co/)
+      - [Nanogenmo](https://nanogenmo.github.io/)
+      - [Emily's Interactive Text Stuff](https://emilydidthis.github.io/webby-tellies/)
+      - [Emily's Nanogenmo](https://alovingexploration.com)
+
+
+
+
 
 ***
 
