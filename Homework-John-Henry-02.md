@@ -155,12 +155,18 @@ from Ellen
 
 NOTE: No class next Thursday 11/23, next class 11/30
 
-**Resources:**
+### Resources:
 
 - [Week 11 syllabus resources](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/04_sound.md)
 - [Sketches from video tutorial](https://editor.p5js.org/jht1493/collections/yKaB3Zfsm)
 
-**Other Resources**
+### Assignment due the night before our next class:
+
+- CREATE/EXPLORE • Create an audio experience using sound synthesis. Create a blog post documenting your work.
+
+- Submit links to post and sketches [in this form](https://docs.google.com/forms/d/1KDQVoxeFZhaDCSlmlRQfXMVYMfKMFKL7zEUqCtlzk38/edit).
+
+### Other Resource
 
 from Ellen p5 demos:
 
