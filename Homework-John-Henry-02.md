@@ -158,7 +158,10 @@ NOTE: No class next Wednesday 11/23, next class 11/30
 ### Resources:
 
 - [Week 11 syllabus resources](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/04_sound.md)
+
 - [Sketches from video tutorial](https://editor.p5js.org/jht1493/collections/yKaB3Zfsm)
+
+- [p5 sound reference](https://p5js.org/reference/#/libraries/p5.sound)
 
 ### Assignment due the night before our next class:
 
