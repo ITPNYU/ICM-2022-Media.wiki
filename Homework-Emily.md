@@ -1,5 +1,8 @@
 ## Week 12(ish)
 
+* DO:
+   - [Complete this worksheet](https://docs.google.com/document/d/1BdockBUt-3YJcMpTORm3YfXyNzuH6AvDJxS1osx7etM/edit).
+
 * RESOURCES FROM CLASS:
    - [Text](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/05_text.md)
    - Code Examples:
