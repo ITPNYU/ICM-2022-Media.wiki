@@ -4,6 +4,9 @@
    - [Text](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/05_text.md)
    - [String documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
    - [Regular Expression Builder](https://regexr.com/)
+   - [Display Strings](https://editor.p5js.org/icm4.0/sketches/Bx95ZWp2z)
+   - [Re-order Words](https://editor.p5js.org/icm4.0/sketches/cgHx2OeKd)
+   - [Count Words](https://editor.p5js.org/icm4.0/sketches/-mE9aOLiU)
 
 * READ AND WATCH:
    - Read [Machines Beat Humans on a Reading Test. But Do They Understand?](https://www.quantamagazine.org/machines-beat-humans-on-a-reading-test-but-do-they-understand-20191017)
