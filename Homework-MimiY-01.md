@@ -32,8 +32,7 @@
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
-   * Bosung & Sophie -- [Bosung Blog](https://bosungdesigns.com/ICM-week-10), [Nostalgic Flash Games]
-(https://editor.p5js.org/Bosung/sketches/x6kgVZLxt)
+   * Bosung & Sophie -- [Bosung Blog](https://bosungdesigns.com/ICM-week-10), [Nostalgic Flash Games](https://editor.p5js.org/Bosung/sketches/x6kgVZLxt)
    * Bosung & Sophie -- [Sophie Blog](https://obsidian-coelurus-1a1.notion.site/Week-11-c40219f88fa548928348a03b88b2f7ec), [Nostalgia game](https://editor.p5js.org/sophiehjlee/sketches/d0xNuDOAL)
    * Anna & Elif -- ([Greco-Turc](https://editor.p5js.org/zelifergin/sketches/URFRGerog)) 
    * Yuxuan & Sarah -- [[The Ritual](https://editor.p5js.org/yuxuanqi9817/sketches/GyzwdW_lJ)] [Sarah Blog](https://www.notion.so/Ritual-1da6b9dfac33446a96526bbd940f1c1e), [Yuxuan Blog](https://yuxuanqi.notion.site/Week-11-Sound-2d981691b075401c8fc3205132131a18)
