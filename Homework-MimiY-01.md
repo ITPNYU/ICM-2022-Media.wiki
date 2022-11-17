@@ -39,6 +39,7 @@
    * Lisa+Nakyung -- [Blog](https://lisajeong-itp.notion.site/Assignment-Sound-b565f9db4c8c4f6fa5cf6d50e3eb208b), [Meditation sound](https://editor.p5js.org/lisa2294/sketches/jxla6VldT)
    * Hank & Maria & Han -- [Han's Blog](https://hanblog.cargo.site/documentation-10-2), [riTmA éxtrAterrESTRIAl](https://editor.p5js.org/hankisthatyou/sketches/P67XFMXKF)
 * Tom and Maryia -- [Sketch] (https://editor.p5js.org/mary-mark/sketches/0U79mtNUN)
+* Zoe and Kota -- [Mediation Audio](https://editor.p5js.org/zoemargolis/sketches/GLAXO7ZRN)
 
 
 ***
