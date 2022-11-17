@@ -37,7 +37,7 @@
    * Bosung & Sophie -- [Sophie Blog](https://obsidian-coelurus-1a1.notion.site/Week-11-c40219f88fa548928348a03b88b2f7ec), [Nostalgia game](https://editor.p5js.org/sophiehjlee/sketches/d0xNuDOAL)
    * Anna & Elif -- ([Greco-Turc](https://editor.p5js.org/zelifergin/sketches/URFRGerog)) 
    * Yuxuan & Sarah -- [[The Ritual](https://editor.p5js.org/yuxuanqi9817/sketches/GyzwdW_lJ)] [Sarah Blog](https://www.notion.so/Ritual-1da6b9dfac33446a96526bbd940f1c1e)
-   * Lisa+Nakyoung -- [Blog](Link to Blog Post), [Meditation sound](https://editor.p5js.org/lisa2294/sketches/jxla6VldT)
+   * Lisa+Nakyung -- [Blog](https://lisajeong-itp.notion.site/Assignment-Sound-b565f9db4c8c4f6fa5cf6d50e3eb208b), [Meditation sound](https://editor.p5js.org/lisa2294/sketches/jxla6VldT)
 
 ***
 
