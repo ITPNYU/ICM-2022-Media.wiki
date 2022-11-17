@@ -138,5 +138,24 @@
 
 ***
 
+## Week 12
+
+* RESOURCES FROM CLASS:
+   - [Text](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/05_text.md)
+   - [String documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
+   - [Regular Expression Builder](https://regexr.com/)
+
+* READ AND WATCH:
+   - Read [Machines Beat Humans on a Reading Test. But Do They Understand?](https://www.quantamagazine.org/machines-beat-humans-on-a-reading-test-but-do-they-understand-20191017)
+      * What does it mean to understanding something?
+   - Watch [Teachable Machine: Image Classification](https://www.youtube.com/watch?v=kwcillcWOg0)
+
+* ADDITIONAL RESOURCES
+   * [Comparative word frequency analysis to find unique keywords.](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/05_text.md#going-further)
+   * [Tutorials on how to get data from web services.](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/06_data.md#data-apis-and-json)
+
+* DO:
+   - [Complete this Worksheet](https://docs.google.com/document/d/1qRZJ1Dt2zADlq-cEyUW3UD7pc3HuH_VONGZbkhlhSf0/edit?usp=sharing)
+   - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project. 
 
 
