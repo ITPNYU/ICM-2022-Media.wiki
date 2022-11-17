@@ -34,6 +34,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
    * Bosung & Sophie -- [Bosung Blog](https://bosungdesigns.com/ICM-week-10), [Nostalgic Flash Games]
 (https://editor.p5js.org/Bosung/sketches/x6kgVZLxt)
+   * Bosung & Sophie -- [Sophie Blog](https://obsidian-coelurus-1a1.notion.site/Week-11-c40219f88fa548928348a03b88b2f7ec), [Nostalgia game](https://editor.p5js.org/sophiehjlee/sketches/d0xNuDOAL)
    * Anna & Elif -- ([Greco-Turc](https://editor.p5js.org/zelifergin/sketches/URFRGerog)) 
 
 ***
