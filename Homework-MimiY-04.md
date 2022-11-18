@@ -38,6 +38,7 @@
    * Peter & Alina -- [moo](https://editor.p5js.org/peterzhn/full/eGvcyeffZ), [Blog](https://wp.nyu.edu/peterzhang_itpblog/interactive-audio/)
    * Simran & Dongxu [Project](https://editor.p5js.org/dx444/sketches/h5ZRAywfQ) [Blog](https://wp.nyu.edu/tischschoolofthearts-dx444_icm_documentation/2022/11/18/dongxus-icm-documentation_007/)
    * Levitia & Orpheas -- [Radiohead play](https://editor.p5js.org/ok2114/sketches/cOUnwCpuv)
+   * Becky & Ding --[Blog](https://noble-crate-609.notion.site/week-11-20341c19ec65431c9738c0ef13c6b9ed)
 
 ***
 
