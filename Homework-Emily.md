@@ -69,6 +69,7 @@
 
 #### Homework Links
    * Austen + Mica - [Sketch](https://editor.p5js.org/austenoooo/sketches/9S9m6YHNG)
+   * Daniel + Lang - [Sketch](https://editor.p5js.org/LangQIN06/sketches/l1DaJ65FC)
 
 ***
 ## Week 10
