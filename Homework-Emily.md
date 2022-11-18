@@ -71,6 +71,7 @@
    * Austen + Mica - [Sketch](https://editor.p5js.org/austenoooo/sketches/9S9m6YHNG)
    * Daniel + Lang - [Sketch](https://editor.p5js.org/LangQIN06/sketches/l1DaJ65FC)
    * Dre + Michelle - [Blog](https://www.notion.so/ICM-Project-2e701baa56ff41c4ba4bc80c403bdfe7)
+   * Cesar + Ranna + Zichen - [9 track loop machine](https://editor.p5js.org/zichen-oliver-yuan/sketches/K06TrkU_w)
 
 ***
 ## Week 10
