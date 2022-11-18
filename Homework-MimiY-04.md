@@ -36,7 +36,7 @@
    * Anvay, Briana, and Lan -- [Cute Aggression](https://editor.p5js.org/bwj224/sketches/6qyieKRD-), [Blog Post](https://bingnaa.notion.site/p5-sound-5d00a4039bd14c6d8c3718ac12e48a56)
    * Dipika & Elodie -- [Sketch](https://editor.p5js.org/elodie33/sketches/3pW45Tmqz), [Elodie Blog](https://quilt-peripheral-c4d.notion.site/week-11-sound-ebd4d991d97d479fa1dc4c224dd3a862)
    * Peter & Alina -- [moo](https://editor.p5js.org/peterzhn/full/eGvcyeffZ), [Blog](https://wp.nyu.edu/peterzhang_itpblog/interactive-audio/)
-   *Simran chodavarapu & Dongxu [Project](https://editor.p5js.org/dx444/sketches/h5ZRAywfQ) [Blog](https://wp.nyu.edu/tischschoolofthearts-dx444_icm_documentation/2022/11/18/dongxus-icm-documentation_007/)
+   * Simran & Dongxu [Project](https://editor.p5js.org/dx444/sketches/h5ZRAywfQ) [Blog](https://wp.nyu.edu/tischschoolofthearts-dx444_icm_documentation/2022/11/18/dongxus-icm-documentation_007/)
 
 ***
 
