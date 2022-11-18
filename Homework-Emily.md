@@ -4,7 +4,7 @@
    - [Markov Chain](https://editor.p5js.org/icm4.0/sketches/r1xCJZl7Z)
    - [Computers Are Learning to Read—But They're Still Not So Smart](https://www.wired.com/story/computers-are-learning-to-read-but-theyre-still-not-so-smart/)
    - [The True Colors of America’s Political Spectrum Are Gray and Green](https://www.nytimes.com/interactive/2020/09/02/upshot/america-political-spectrum.html?smid=ig-nytimes&utm_source=curalate_like2buy&utm_medium=curalate_like2buy_3euQ1BMQ__df46973f-1c4b-49ab-a8c6-0b6b035569f9&crl8_id=df46973f-1c4b-49ab-a8c6-0b6b035569f9)
-   - [Turing Test](https://docs.google.com/document/d/1pE-rlcnH5d3DiDbpapp7MTf7Ic3RoYTkVc04Iz5J6JE/edit?usp=sharing) from [The Next Word]
+   - [Turing Test](https://docs.google.com/document/d/1pE-rlcnH5d3DiDbpapp7MTf7Ic3RoYTkVc04Iz5J6JE/edit?usp=sharing) from [The Next Word](https://www.newyorker.com/magazine/2019/10/14/can-a-machine-learn-to-write-for-the-new-yorker)
    - [Mitten versus Keys](https://editor.p5js.org/icm4.0/sketches/3oNgRCa6l) | [Teachable Machine](https://teachablemachine.withgoogle.com/train/image)
 
 * DO: 
