@@ -68,7 +68,7 @@
    - [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/05_text.md#tutorials)
 
 #### Homework Links
-   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
+   * Austen + Mica - (Sketch)[https://editor.p5js.org/austenoooo/sketches/9S9m6YHNG]
 
 ***
 ## Week 10
