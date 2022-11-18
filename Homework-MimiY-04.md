@@ -37,7 +37,7 @@
    * Dipika & Elodie -- [Sketch](https://editor.p5js.org/elodie33/sketches/3pW45Tmqz), [Elodie Blog](https://quilt-peripheral-c4d.notion.site/week-11-sound-ebd4d991d97d479fa1dc4c224dd3a862), [Dipika's Blog](https://www.notion.so/dipikatitus/Week-11-Sound-Assignment-8513de9b357f464487c268150c9ea131)
    * Peter & Alina -- [moo](https://editor.p5js.org/peterzhn/full/eGvcyeffZ), [Blog](https://wp.nyu.edu/peterzhang_itpblog/interactive-audio/)
    * Simran & Dongxu [Project](https://editor.p5js.org/dx444/sketches/h5ZRAywfQ) [Blog](https://wp.nyu.edu/tischschoolofthearts-dx444_icm_documentation/2022/11/18/dongxus-icm-documentation_007/)
-   * Levitia & Orpheas -- [Radiohead play](https://editor.p5js.org/ok2114/sketches/cOUnwCpuv) [Blog](https://lvtss.notion.site/Week-11-d930cc8862fd4ead9b0f5458e180b3a4)
+   * Levitia & Orpheas -- [Radiohead play](https://editor.p5js.org/ok2114/sketches/cOUnwCpuv) , [Blog](https://lvtss.notion.site/Week-11-d930cc8862fd4ead9b0f5458e180b3a4)
    * Becky & Ding --[Blog](https://noble-crate-609.notion.site/week-11-20341c19ec65431c9738c0ef13c6b9ed)
    * Bingrui & Xiaoran --[sketch](https://editor.p5js.org/cxran999/sketches/Azwgtz6we)
 
