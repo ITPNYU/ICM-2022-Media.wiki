@@ -101,7 +101,7 @@
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
-* Alina + Becky + Simran [Kandinsky+Munk](https://www.notion.so/ICM-Kandinsky-Munk-5e13c1ada07f40e995bfd08d3179aeb4), [Sketch](https://editor.p5js.org/AliG3386/full/rHL_qaQgV)
+* Alina + Becky + Simran [Kandinsky+Munk](https://www.notion.so/ICM-Kandinsky-Munk-5e13c1ada07f40e995bfd08d3179aeb4), [Sketch](https://editor.p5js.org/AliG3386/full/rHL_qaQgV),[Blog](https://iris-club-2ec.notion.site/W9-Pixel-Project-1e62680356fd44a7b1cd5cf3ae81f4f2)
 * Peter + Briana [waves](https://bingnaa.notion.site/p5-pixels-9be52f08d6f748058874d93dd385692d), [Sketch](https://editor.p5js.org/peterzhn/full/TtmDi81G1)
 * Anvay + Levitia -- [Blog](https://lvtss.notion.site/Week-9-Pixels-Group-Assignment-097fbad0b9f24ecb8b564f5e49f35611), [Sketch](https://editor.p5js.org/lvtss/full/nBgE9obqv)
 * Dongxu + Lan -- [Blog](https://wp.nyu.edu/tischschoolofthearts-dx444_icm_documentation/2022/11/04/dongxus-icm-documentation_006/)
