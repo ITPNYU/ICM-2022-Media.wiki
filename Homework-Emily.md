@@ -1,11 +1,14 @@
-## Week 13: FINAL PRESENTATION!
+## Week 13(ish): Data/Final Presentations
 * RESOURCES FROM CLASS:
    - [Data](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/06_data.md)
    - [Markov Chain](https://editor.p5js.org/icm4.0/sketches/r1xCJZl7Z)
+   - [Computers Are Learning to Read—But They're Still Not So Smart](https://www.wired.com/story/computers-are-learning-to-read-but-theyre-still-not-so-smart/)
+   - [The True Colors of America’s Political Spectrum Are Gray and Green](https://www.nytimes.com/interactive/2020/09/02/upshot/america-political-spectrum.html?smid=ig-nytimes&utm_source=curalate_like2buy&utm_medium=curalate_like2buy_3euQ1BMQ__df46973f-1c4b-49ab-a8c6-0b6b035569f9&crl8_id=df46973f-1c4b-49ab-a8c6-0b6b035569f9)
+   - [Turing Test](https://docs.google.com/document/d/1pE-rlcnH5d3DiDbpapp7MTf7Ic3RoYTkVc04Iz5J6JE/edit?usp=sharing) from [The Next Word]
    - [Mitten versus Keys](https://editor.p5js.org/icm4.0/sketches/3oNgRCa6l) | [Teachable Machine](https://teachablemachine.withgoogle.com/train/image)
 
 * DO: 
-   - Your final presentation! You can take something you did earlier this semester and expand it. You can scratch a new itch. You can make a Frankenstein project by combining earlier code. Remember it is still a 1-week assignment.
+   - Your final presentation! You can take something you did earlier this semester and expand it. You can scratch a new itch. You can make a Frankenstein project by combining earlier code. Remember it is still a 2-week assignment.
    - Prepare a 5-10 minute presentation to demonstrate what your project does that emphasizes its computational aspects. 
       - Break down 1 algorithm in your code for us. Explain how it works. (It can be 1 line of code.)
       - Big Question to Think About: How did "coding" this project help you understand what you were doing in a different way? 
@@ -14,6 +17,8 @@
       - If your project can only be demo'd outside of class, please show a short video (< 2 minutes) of the experience. 
       - If your project was a collaboration, explain what you did.
    - Post documentation in the form of a blog post. Ideally something visual, some written thoughts, and code. How do you feel about WHY you want to use code in your work now compared with the beginning of the semester? If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!). If it is a collaboration, please describe your contribution to the project.
+
+***
 
 ## Week 12(ish)
 
@@ -45,10 +50,6 @@
       - [Nanogenmo](https://nanogenmo.github.io/)
       - [Emily's Interactive Text Stuff](https://emilydidthis.github.io/webby-tellies/)
       - [Emily's Nanogenmo](https://alovingexploration.com)
-
-
-
-
 
 ***
 
