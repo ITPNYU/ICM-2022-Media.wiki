@@ -33,7 +33,7 @@
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
-   * Anvay, Briana, and Lan -- [Cute Aggression](https://editor.p5js.org/bwj224/sketches/6qyieKRD-)
+   * Anvay, Briana, and Lan -- [Cute Aggression](https://editor.p5js.org/bwj224/sketches/6qyieKRD-), [Blog Post](https://bingnaa.notion.site/p5-sound-5d00a4039bd14c6d8c3718ac12e48a56)
 
 ***
 
