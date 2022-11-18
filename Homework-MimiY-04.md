@@ -39,7 +39,7 @@
    * Simran & Dongxu [Project](https://editor.p5js.org/dx444/sketches/h5ZRAywfQ) [Blog](https://wp.nyu.edu/tischschoolofthearts-dx444_icm_documentation/2022/11/18/dongxus-icm-documentation_007/) [Blog2](https://iris-club-2ec.notion.site/W12-SoundCompProject-c6de3025721b4d9faffd4e0a6c39772c)
    * Levitia & Orpheas -- [Radiohead play](https://editor.p5js.org/ok2114/sketches/cOUnwCpuv) , [Blog](https://lvtss.notion.site/Week-11-d930cc8862fd4ead9b0f5458e180b3a4)
    * Becky & Ding --[Blog](https://noble-crate-609.notion.site/week-11-20341c19ec65431c9738c0ef13c6b9ed)
-   * Bingrui & Xiaoran --[sketch](https://editor.p5js.org/cxran999/sketches/Azwgtz6we)
+   * Bingrui & Xiaoran --[sketch](https://editor.p5js.org/cxran999/sketches/Azwgtz6we)[blog](https://www.notion.so/ICM-Sound-fc7cc74e9075434abd8bfd5d5bf6b98f)
 
 ***
 
