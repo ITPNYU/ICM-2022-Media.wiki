@@ -386,15 +386,14 @@ Hsin-Chien Huang](https://www.youtube.com/watch?v=AvHYZO3yKD4)
 
 ### Assignment due at the start of our next class:
 - FINAL PROJECT PROPOSAL
-    - Research your project and collect some notes, such as:
+    - PART 1 • Research your project and collect some notes, such as:
         - **Inspirations** • How did you become interested in this idea? quotes, photographs, products, projects, people, music, political events, social ills
         - **Source material** • Drawings, images, videos, sounds, text
         - **Code** • Your own sketches and/or other people's sketches
         - **Ideas for title** • And maybe a 1-sentence description?
         - **Context** • What is the story? Who's it for? How will people experience it? Is it interactive? Is it practical? Is it for fun? Is it emotional? Is it to provoke something?
         - **Questions for your classmates** • What are you unsure of, conceptually and technically? On what aspect(s) would you like feedback?
-    - Add [two (2) to three (3) slides to this deck](https://docs.google.com/presentation/d/1F98j4gOANSndhFwHghqxB_mrNOOdZ6OZduXHLWTi2ds/edit?usp=sharing) to share your proposal. Consider using the list above as an outline to illustrate what’s in your head(s), e.g. include some keywords, images, or embed video, etc.
-    - Everyone will have ~4-5 minutes each to share in our next class.
+    - PART 2 • Add [two (2) to three (3) slides to this deck](https://docs.google.com/presentation/d/1F98j4gOANSndhFwHghqxB_mrNOOdZ6OZduXHLWTi2ds/edit?usp=sharing) to share your proposal. Consider using the list above as an outline to illustrate what’s in your head(s), e.g. include some keywords, images, or embed video, etc. Everyone will have ~4-5 minutes each to share in our next class.
 
 ## Week 12 • Nov 29 • Final Project Proposals 
 ### In class:
@@ -403,10 +402,10 @@ Hsin-Chien Huang](https://www.youtube.com/watch?v=AvHYZO3yKD4)
 
 ### Assignment due at the start of next class:
 - FINAL PROJECT PROTOTYPE
-    - Create a working prototype of your final project to user test in class next week. 
-    - If your project is screen-based, be prepared to share a live sketch, full-screen if possible.
-    - If your project involves some type of physical interaction, ideally bring it to class or show a short video (~2min)
-    - Consider the kind of feedback that will be most useful for your project's development. Prepare some open-ended questions for your testers that focus on specific aspects of your project that you’re unsure of or want to know more about, e.g. “What did you take away from this project?” instead of “Do you get that my project is about XYZ?​” 
+    - PART 1 • Create a working prototype of your final project to user test in class next week. 
+        - If your project is screen-based, be prepared to share a live sketch, full-screen if possible.
+        - If your project involves some type of physical interaction, ideally bring it to class or show a short video (~2min)
+    - PART 2 • Consider the kind of feedback that will be most useful for your project's development. Prepare some open-ended questions for your testers that focus on specific aspects of your project that you’re unsure of or want to know more about, e.g. “What did you take away from this project?” instead of “Do you get that my project is about XYZ?​” 
     - Submit on [our homework form](https://forms.gle/A8XWjVXGjZheys2j7).
 
 ## Week 13 • Dec 6 • Final Project User Testing
@@ -416,8 +415,8 @@ Hsin-Chien Huang](https://www.youtube.com/watch?v=AvHYZO3yKD4)
 
 ### Assignment due at the start of next class:
 - FINAL PROJECT
-    - Part 1 • Complete your final project.
-    - Part 2 • Write your final project documentation in the form of a blog post (or Notion, Google Doc, etc). It's up to you to figure out how to best document your project. Here are some guidelines if you aren't sure what to include:
+    - PART 1 • Complete your final project.
+    - PART 2 • Write your final project documentation in the form of a blog post (or Notion, Google Doc, etc). It's up to you to figure out how to best document your project. Here are some guidelines if you aren't sure what to include:
         - Title and a brief written description
         - Visual documentation such as a sketch running online, images, video, etc.
         - References such as links to related projects, code samples, etc.
@@ -427,7 +426,7 @@ Hsin-Chien Huang](https://www.youtube.com/watch?v=AvHYZO3yKD4)
         - Next steps to further develop the project.
         - If the project is a collaboration, each person needs to contribute code and submit a post documenting their contributions., to the project.
         - Be sure to [cite the sources](https://github.com/ITPNYU/ICM-2022-Media#statement-of-academic-integrity) of any material / code you use with the exception of examples provided by the instructors or demonstrated for the course.
-    - Part 3 • Prepare a ~4-5 minute presentation to demonstrate what your project does that emphasizes its computational aspects. Feel free to include any questions to direct feedback after your presentation.  
+    - PART 3 • Prepare a ~4-5 minute presentation to demonstrate what your project does that emphasizes its computational aspects. Feel free to include any questions to direct feedback after your presentation.  
         - If your project is interactive, be prepared to share a live sketch online. Aim to share a project running full-screen.
         - If your project involves physical interaction, as a backup, prepare a short video (~2min) of the experience.
     - Submit on [our homework form](https://forms.gle/A8XWjVXGjZheys2j7).
