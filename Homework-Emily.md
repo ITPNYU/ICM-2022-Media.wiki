@@ -41,7 +41,7 @@
       - [Bionic Reading](https://www.creativebloq.com/news/bionic-reading)
       - [Jumbled Letters](https://www.ultimatesolver.com/en/jumbled-letters)
       - [Erasure Poems](https://www.google.com/search?q=erasure+poems&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiO1-ej0LP7AhWVK1kFHb-OBFoQ_AUoAXoECAIQAw&biw=1920&bih=944#imgrc=gkplX3e6gRkQtM)
-      - Diana Khoi Nguyen – American Poet
+      - [Diana Khoi Nguyen – American Poet](https://www.youtube.com/watch?v=t403THK_7q4)
       - [Project Gutenberg](https://www.gutenberg.org/) – free ebooks
       - [The HTML Review](https://thehtml.review/)
       - [Telescopic Text](http://basseq.com/fun/telescopictext/#)
@@ -90,6 +90,7 @@
    * Daniel + Lang - [Sketch](https://editor.p5js.org/LangQIN06/sketches/l1DaJ65FC)
    * Dre + Michelle - [Blog](https://www.notion.so/ICM-Project-2e701baa56ff41c4ba4bc80c403bdfe7)
    * Cesar + Ranna + Zichen - [9 track loop machine](https://editor.p5js.org/zichen-oliver-yuan/sketches/K06TrkU_w)
+   * Anna + Effy - [Blog](https://annaylin.notion.site/Squishy-Sounds-7924d6fe83d74175b406fa459df959b7)
 
 ***
 ## Week 10
