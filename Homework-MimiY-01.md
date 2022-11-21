@@ -42,7 +42,7 @@
       - [Les Percussions de Kouroussa](https://www.youtube.com/watch?v=BdBRuHuUhJo&ab_channel=LesPercussionsdeKouroussa)
 
 * DO:
-   - Work in pairs. Due next week. Create a 30-60s sound composition. No visuals. Just sound. 
+   - Work in pairs. Due next week. Build a 60s algorithmic sound composition. No visuals. Just sound. 
       - Prepare 1-3 words to describe the piece. Listen to what you've made. Adjust your words. 
       - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
    - Ideas for what you could do:
