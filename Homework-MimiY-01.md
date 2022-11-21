@@ -62,7 +62,7 @@
    * Anna & Elif -- ([Greco-Turc](https://editor.p5js.org/zelifergin/sketches/URFRGerog)) 
    * Yuxuan & Sarah -- [[The Ritual](https://editor.p5js.org/yuxuanqi9817/sketches/GyzwdW_lJ)] [Sarah Blog](https://www.notion.so/Ritual-1da6b9dfac33446a96526bbd940f1c1e), [Yuxuan Blog](https://yuxuanqi.notion.site/Week-11-Sound-2d981691b075401c8fc3205132131a18)
    * Lisa+Nakyung -- [Blog](https://lisajeong-itp.notion.site/Assignment-Sound-b565f9db4c8c4f6fa5cf6d50e3eb208b), [Meditation sound](https://editor.p5js.org/lisa2294/sketches/jxla6VldT)
-   * Hank & Maria & Han -- [Han's Blog](https://hanblog.cargo.site/documentation-10-2), [riTmA éxtrAterrESTRIAl](https://editor.p5js.org/hankisthatyou/sketches/P67XFMXKF)
+   * Hank & Maria & Han -- [Han's Blog](https://hanblog.cargo.site/documentation-10-2), [riTmA éxtrAterrESTRIAl](https://editor.p5js.org/hankisthatyou/sketches/P67XFMXKF),[Maria's blog](https://mpm9038.wixsite.com/maria-s-creative-sui/blog)
 * Tom and Maryia -- [Sketch] (https://editor.p5js.org/mary-mark/sketches/0U79mtNUN)
 * Zoe and Kota -- [Mediation Audio](https://editor.p5js.org/zoemargolis/sketches/GLAXO7ZRN)
 
