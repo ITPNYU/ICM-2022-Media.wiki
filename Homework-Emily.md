@@ -8,7 +8,7 @@
    - [Mitten versus Keys](https://editor.p5js.org/icm4.0/sketches/3oNgRCa6l) | [Teachable Machine](https://teachablemachine.withgoogle.com/train/image)
 
 * DO: 
-   - Your final presentation! You can take something you did earlier this semester and expand it. You can scratch a new itch. You can make a Frankenstein project by combining earlier code. Remember it is still a 2-week assignment.
+   - Your final presentation! (Due: Friday, December 2nd!) You can take something you did earlier this semester and expand it. You can scratch a new itch. You can make a Frankenstein project by combining earlier code. Remember it is still a 2-week assignment.
    - Prepare a 5-10 minute presentation to demonstrate what your project does that emphasizes its computational aspects. 
       - Break down 1 algorithm in your code for us. Explain how it works. (It can be 1 line of code.)
       - Big Question to Think About: How did "coding" this project help you understand what you were doing in a different way? 
