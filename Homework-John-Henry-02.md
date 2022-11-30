@@ -9,8 +9,8 @@ ICM Section 02 • Meeting Wednesday 12:10PM - 2:40PM EST in Room 411
 - [Week 9 Video](#week-9-video)
 - [Week 10 Sound Analysis](#week-10-sound-analysis)
 - [Week 11 Sound Synthesis](#week-11-sound-synthesis)
-<!--
 - [Week 12 Text Data](#week-12-text-data)
+<!--
 - [Week 13 prototype presentation](#week-13-prototype-presentation)
 - [Week 14](#-week-14) -->
 
