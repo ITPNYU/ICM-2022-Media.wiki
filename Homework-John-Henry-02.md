@@ -230,3 +230,109 @@ from Ellen p5 demos:
   - [Body Beat by Vibert Thio](https://vibertthio.com/body-rhythm/)
   - [Semi-Conductor](https://semiconductor.withgoogle.com/)
   - [Body Synth](https://experiments.withgoogle.com/body-synth)
+
+--
+
+## Week 12 Text Data
+
+### [Week 12 Slides](https://docs.google.com/presentation/d/1Cy4LOQfxhhbm5WgYnHVyKZMu0pc_1kij0b-X6j7lmo0/edit#slide=id.g15450b93497_0_0)
+
+### In class:
+
+- Listen to homework
+- Data
+  - of Text
+  - as JSON
+  - from API
+- Final project overview
+
+### Resources:
+
+- [Text Syllabus resources](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/05_text.md)
+- [Data Syllabus resources](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/06_data.md)
+
+### Syllabus Examples:
+
+from Ellen (mostly).
+
+#### Text
+
+- [Text Syllabus resources](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/05_text.md)
+- p5 examples
+  - [text points perlin noise](https://editor.p5js.org/jht1493/sketches/FoN8-xraX)
+  - [Array vs string](https://editor.p5js.org/enickles/sketches/cS1z6I_iv)
+  - [Dancing characters](https://editor.p5js.org/enickles/sketches/C0VBch8Hr)
+  - [Random story starters](https://editor.p5js.org/enickles/sketches/Y3GIzQA1e)
+  - [Draw with lines from a poem](https://editor.p5js.org/enickles/sketches/PdtF99FVE)
+  - [Book word and keyword count](https://editor.p5js.org/enickles/sketches/RwPOY9R2F)
+  - Carrie Wang's [Scrolling Text and Drawing the Text Array](https://carriesijiawang.com/3cc/)
+  - Alllison Parrish's [Interactive Type Examples](http://comptypo.decontextualize.com/public/interactive-demos.html)
+  - Generative Design [P.3. Type Examples](http://www.generative-gestaltung.de/2/)
+- Font resources
+  - [Adding Google Web Fonts](https://github.com/processing/p5.js/wiki/Drawing-Text-Using-Web-Fonts)
+  - [Uploading Custom Font Files](https://github.com/processing/p5.js/wiki/How-to-load-custom-fonts-to-p5.js-web-editor)
+  - [Font Squirrel: Free Font Utopia](https://www.fontsquirrel.com/)
+  - [The League of Movable Type](https://www.theleagueofmoveabletype.com/)
+- Related projects
+  - [the html review](https://thehtml.review/)
+  - [Type Dynamics by Lust](https://www.designboom.com/design/typedynamics-by-jurriaan-schroferlust-12-24-2013/)
+  - [Text Rain by Romy Achituv & Camille Utterback](http://camilleutterback.com/projects/text-rain/)
+  - [Legible City by Jeffrey Shaw and Dirk Groeneveld](https://www.jeffreyshawcompendium.com/portfolio/legible-city/)
+  - [How to Make a Dadaist Poem](https://www.writing.upenn.edu/~afilreis/88v/tzara.html)
+  - [The Oulipo Group’s Generative Word Games](https://hyperallergic.com/172995/the-oulipo-groups-generative-word-games/)
+  - [Writing with the Machine with Robin Sloan](https://vimeo.com/232545219)
+  - [Google Experiments AI + Writing Collection](https://experiments.withgoogle.com/collection/aiwriting)
+
+#### Data & APIs
+
+- [Data Syllabus resources](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/06_data.md)
+- p5 examples
+  - [loadJSON covid-19](https://editor.p5js.org/jht1493/sketches/JG-Wh7SQz)
+  - [loadJSON covid19 graph](https://editor.p5js.org/jht1493/sketches/1ZajWH3S8)
+  - [JavaScript Object Literal vs JSON Data Format](https://editor.p5js.org/enickles/sketches/nMK3uyIHz)
+  - [JSON Data File example](https://editor.p5js.org/enickles/sketches/qspvph5bs)
+  - Querying an API: [Visualize temperature from Open Weather](https://editor.p5js.org/enickles/sketches/PaTGSstM6)
+- JSON resources
+  - [Working with JSON](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON)
+  - [JSON Formatter Chrome Extension](https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa?hl=en)
+  - [Formatting and Validating JSON](https://jsonformatter.curiousconcept.com/#)
+  - [Coding Train Intro to Data and APIs](https://www.youtube.com/watch?v=rJaXOFfwGVw&feature=youtu.be&list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r) (includes working with Wordnik, NYTimes, Giphy, and Wikipedia APIs)
+- Data sources
+  - You!
+  - [Static Corpora](https://github.com/dariusk/corpora/tree/master/data)
+  - [Public APIs](https://github.com/public-apis/public-apis)
+  - [Data is Plural](https://tinyletter.com/data-is-plural/archive)
+- Related projects
+  - [Shirley Wu](https://shirleywu.studio/)
+  - [Jason Snell](https://www.primary-assembly.com/)
+  - [The Library of Missing Datasets by Mimi Onuoha](https://mimionuoha.com/the-library-of-missing-datasets)
+  - [Listen to Wikipedia by Stephen LaPorte and Mahmoud Hashemi](http://listen.hatnote.com/)
+  - [See, also: A collection of our favorite visualizations built on Wikipedia data, curated by Hatnote](https://seealso.org/)
+  - [Numbers Series: performance and sound installations by Mendi + Keith Obadike](https://blacksoundart.com/#/numbers-station-series/), related article: [Reading the Numbers of Stop-and-Frisk](https://hyperallergic.com/237694/reading-the-numbers-of-stop-and-frisk/)
+  - [We Need Us by Julie Freeman](https://blog.ted.com/data-becomes-art-in-julie-freemans-we-need-us/)
+  - [The True Colors of America’s Political Spectrum Are Gray and Green](https://www.nytimes.com/interactive/2020/09/02/upshot/america-political-spectrum.html?smid=ig-nytimes&crl8_id=df46973f-1c4b-49ab-a8c6-0b6b035569f9)
+  - [Dear Data by Giorgia Lupi and Stefanie Posavec ](http://giorgialupi.com/dear-data)
+  - [Sleep Drawings by Laurie Frick](https://www.lauriefrick.com/sleepdrawings)
+  - [Visual Essays by The Pudding](https://pudding.cool/)
+  - [Heartmonic (heart+harmonic)](https://www.thelisapark.com/work/heartmonic) and [Eunoia (Version 2)](https://www.thelisapark.com/work/eunoia2) by [Lisa Park](https://www.thelisapark.com/)
+  - [Engaging the Data Science Community with Met Open Access API](https://www.metmuseum.org/blogs/collection-insights/2020/met-api-computer-learning)
+  - [45 Ways to Communicate Two Quantities](https://en.rockcontent.com/blog/45-ways-to-communicate-two-quantities/)
+
+### Final Project Assignment
+
+You have two weeks to complete your final project.
+
+- DESCRIPTION
+
+  - Your final project is an open-ended creative project that builds off or is inspired by the concepts in this class. It is also an opportunity to push your abilities to produce something that utilizes what you have learned.
+  - There is no requirement to use a particular aspect of programming. Focus on an idea that excites you and choose the best programming concepts and tools to help you realize it.
+  - You can take something you've already made and develop it further or create something entirely new.
+  - Final projects can be one part of a larger project integrated with a different class.
+  - Final projects can be collaborations with anyone in any class. Group projects are welcome and encouraged, and it is expected that everyone contribute their own code to the project.
+  - It’s okay to keep things simple and small in scope. If your project idea is a big one, consider documenting the larger idea but implementing just a small piece of it.
+
+### Assignment due the night before our next class:
+
+- Begin your final project, submit work in progress for review in next class.
+
+- Submit links to post and sketches [in this form](https://docs.google.com/forms/d/1KDQVoxeFZhaDCSlmlRQfXMVYMfKMFKL7zEUqCtlzk38/edit).
