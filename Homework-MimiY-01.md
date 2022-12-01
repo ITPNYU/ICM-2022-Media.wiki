@@ -1,6 +1,8 @@
 ## Week 13: FINAL PRESENTATION!
 * RESOURCES FROM CLASS:
    - [Data](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/06_data.md)
+   - [ml5](https://ml5js.org/)
+   - [Teachable Machine](https://teachablemachine.withgoogle.com/)
    - [Uncommented Random Word Generator](https://editor.p5js.org/icm4.0/sketches/wYcuRS4W-)
    - [Commented Random Word Generator](https://editor.p5js.org/icm4.0/sketches/CKhNhmtNi)
    - [Markov Chain](https://editor.p5js.org/icm4.0/sketches/7HnHdJRC-)
