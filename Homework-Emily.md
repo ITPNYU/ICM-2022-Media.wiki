@@ -20,7 +20,7 @@
    * Lang - [Final blog](https://wp.nyu.edu/langq/week-12-final-sunset/)
    * Daniel - [Experimenting with L-Systems](https://rough-buffer-c0b.notion.site/Experimenting-with-L-Systems-fd468a4f7d974b5586381b43d01d3928)
    * Anna - [AI loves horror](https://editor.p5js.org/iguannalin/full/APZLgf29H)
-   * Ranna - [Chakras](https://editor.p5js.org/ranna.adhikari58/sketches/gt0rr2FXs)
+   * Ranna - [Chakras](https://editor.p5js.org/ranna.adhikari58/sketches/gt0rr2FXs), [Blog](https://roasted-witch-26d.notion.site/ICM-FINAL-3913dba234ec41c3b02dcde4ff2b2a0a)
    * Efrat - [Sound Visualizer](https://wp.nyu.edu/tischschoolofthearts-icm/2022/12/02/sound_visualizer/)
    * Mica - [Future Me](https://editor.p5js.org/mll9041/sketches/zWfWfczXD)
    * Austen - [Final Project (WIP)](https://austenoooo.github.io/icm-final-project/)
