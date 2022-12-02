@@ -22,6 +22,7 @@
    * Anna - [AI loves horror](https://editor.p5js.org/iguannalin/full/APZLgf29H)
    * Ranna - [Chakras](https://editor.p5js.org/ranna.adhikari58/sketches/gt0rr2FXs)
    * Efrat - [Sound Visualizer](https://wp.nyu.edu/tischschoolofthearts-icm/2018/08/20/sound_visualizer/)
+   * Mica - [Future Me](https://editor.p5js.org/mll9041/sketches/zWfWfczXD)
 
 ***
 
