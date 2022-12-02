@@ -1,3 +1,5 @@
+https://m.albert.nyu.edu/app/student/nyuCrseEval/crseEval/1228/22588/T_ITP/10
+
 ## Week 13(ish): Data/Final Presentations
 * RESOURCES FROM CLASS:
    - [Data](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/06_data.md)
