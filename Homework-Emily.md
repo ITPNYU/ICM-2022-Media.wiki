@@ -24,6 +24,7 @@
    * Efrat - [Sound Visualizer](https://wp.nyu.edu/tischschoolofthearts-icm/2022/12/02/sound_visualizer/)
    * Mica - [Future Me](https://editor.p5js.org/mll9041/sketches/zWfWfczXD)
    * Austen - [Final Project (WIP)](https://austenoooo.github.io/icm-final-project/)
+   * Dre - [Editor](https://editor.p5js.org/jacome.andrea/sketches/TJTqM7fX0) | [Blog](https://invented-leader-f3b.notion.site/ICM-Final-Project-a59d74357f8a42bf9dff7e39fae990cd)
 
 
 ***
