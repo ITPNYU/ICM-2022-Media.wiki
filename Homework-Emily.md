@@ -19,6 +19,7 @@
    - Post documentation in the form of a blog post. Ideally something visual, some written thoughts, and code. How do you feel about WHY you want to use code in your work now compared with the beginning of the semester? If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!). If it is a collaboration, please describe your contribution to the project.
    * Lang - [Final blog](https://wp.nyu.edu/langq/week-12-final-sunset/)
    * Daniel - [Experimenting with L-Systems](https://rough-buffer-c0b.notion.site/Experimenting-with-L-Systems-fd468a4f7d974b5586381b43d01d3928)
+   * Anna - [AI loves horror](https://editor.p5js.org/iguannalin/full/APZLgf29H)
 ***
 
 ## Week 12(ish)
