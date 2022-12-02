@@ -20,6 +20,8 @@
    * Lang - [Final blog](https://wp.nyu.edu/langq/week-12-final-sunset/)
    * Daniel - [Experimenting with L-Systems](https://rough-buffer-c0b.notion.site/Experimenting-with-L-Systems-fd468a4f7d974b5586381b43d01d3928)
    * Anna - [AI loves horror](https://editor.p5js.org/iguannalin/full/APZLgf29H)
+   * Ranna - [Chakras](https://editor.p5js.org/ranna.adhikari58/sketches/gt0rr2FXs)
+
 ***
 
 ## Week 12(ish)
