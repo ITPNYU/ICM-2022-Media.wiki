@@ -17,7 +17,7 @@
       - If your project can only be demo'd outside of class, please show a short video (< 2 minutes) of the experience. 
       - If your project was a collaboration, explain what you did.
    - Post documentation in the form of a blog post. Ideally something visual, some written thoughts, and code. How do you feel about WHY you want to use code in your work now compared with the beginning of the semester? If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!). If it is a collaboration, please describe your contribution to the project.
-
+   * Lang - [Final blog](https://wp.nyu.edu/langq/week-12-final-sunset/)
 ***
 
 ## Week 12(ish)
