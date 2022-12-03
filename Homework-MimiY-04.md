@@ -3,8 +3,7 @@
    - [Data](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/06_data.md)
    - [ml5](https://ml5js.org/)
    - [Teachable Machine](https://teachablemachine.withgoogle.com/)
-   - [Uncommented Random Word Generator](https://editor.p5js.org/icm4.0/sketches/wYcuRS4W-)
-   - [Commented Random Word Generator](https://editor.p5js.org/icm4.0/sketches/W_-JekBRj)
+   - [Uncommented Random Word Generator](https://editor.p5js.org/icm4.0/sketches/wYcuRS4W-) | [Commented Version](https://editor.p5js.org/icm4.0/sketches/W_-JekBRj)
    - [Markov Chain](https://editor.p5js.org/icm4.0/sketches/7HnHdJRC-)
    - [Nostrils-Smile-Eyebrows](https://editor.p5js.org/icm4.0/sketches/y52yEUbMJ)
  
