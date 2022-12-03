@@ -1,3 +1,30 @@
+## Week 13: FINAL PRESENTATION!
+* RESOURCES FROM CLASS:
+   - [Data](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/06_data.md)
+   - [ml5](https://ml5js.org/)
+   - [Teachable Machine](https://teachablemachine.withgoogle.com/)
+   - [Uncommented Random Word Generator](https://editor.p5js.org/icm4.0/sketches/wYcuRS4W-)
+   - [Commented Random Word Generator](https://editor.p5js.org/icm4.0/sketches/W_-JekBRj)
+   - [Markov Chain](https://editor.p5js.org/icm4.0/sketches/7HnHdJRC-)
+   - [Nostrils-Smile-Eyebrows](https://editor.p5js.org/icm4.0/sketches/y52yEUbMJ)
+ 
+* DO: 
+   - Your final presentation! You can take something you did earlier this semester and expand it. You can scratch a new itch. You can make a Frankenstein project by combining earlier code. Remember it is still a 1-week assignment.
+   - Prepare a 5 minute presentation to demonstrate what your project does that emphasizes its computational aspects. Ideas for what you can shape your presentation:
+      - Big Question to Think About: How did "coding" this project help you understand what you were doing in a different way? 
+      - You don't have to explain the whole thing. Pick one algorithm you wrote and deconstruct it for us.
+      - If your project is interactive, be prepared to have someone else in the class interact with it to demo what it does. (This includes preparing clear instructions.)
+      - If your project is an interactive instrument intended for performance, be prepared to perform a composed piece.
+      - If your project can only be demo'd outside of class, please show a short video (< 2 minutes) of the experience. 
+      - If your project was a collaboration, explain what part you did.
+   - Post documentation in the form of a blog post. Ideally something visual, some written thoughts, and code. How do you feel about WHY you want to use code in your work now compared with the beginning of the semester? If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!). 
+
+#### Homework Links
+
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
+
+***
+
 ## Week 12
 
 * RESOURCES FROM CLASS:
