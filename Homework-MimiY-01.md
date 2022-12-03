@@ -4,8 +4,7 @@
    - [ml5](https://ml5js.org/)
    - [Teachable Machine](https://teachablemachine.withgoogle.com/)
    - [ChatGPT: It's gotten less amnesic...](https://arstechnica.com/information-technology/2022/12/openai-invites-everyone-to-test-new-ai-powered-chatbot-with-amusing-results/) | [Is a hot dog a sandwich?](https://twitter.com/ibogost/status/1598352968369451009?s=20&t=fNSFL2JdkiGxPxiKiHovnQ) | [Who is Harold Coward?](https://twitter.com/michael_nielsen/status/1598369104166981632?s=20&t=Wyx9n-j-xl3CHdOR5jHeZg)
-   - [Uncommented Random Word Generator](https://editor.p5js.org/icm4.0/sketches/wYcuRS4W-)
-   - [Commented Random Word Generator](https://editor.p5js.org/icm4.0/sketches/CKhNhmtNi)
+   - [Uncommented Random Word Generator](https://editor.p5js.org/icm4.0/sketches/wYcuRS4W-) | [Commented](https://editor.p5js.org/icm4.0/sketches/CKhNhmtNi)
    - [Markov Chain](https://editor.p5js.org/icm4.0/sketches/7HnHdJRC-)
    - [Nostrils-Smile-Eyebrows](https://editor.p5js.org/icm4.0/sketches/y52yEUbMJ)
  
