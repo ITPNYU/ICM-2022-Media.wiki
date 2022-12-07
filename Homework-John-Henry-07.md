@@ -10,7 +10,7 @@ ICM Section 07 • Meeting Tuesday 12:10PM - 2:40PM EST in Room 411
 - [Week 10 Sound Analysis](#week-10-sound-analysis)
 - [Week 11 Sound Synthesis](#week-11-sound-synthesis)
 - [Week 12 Text Data](#week-12-text-data)
-- [Week 14 Final Project Presentation](#-week-14-final-project-presentation)
+- [Week 14 Final Project Presentation](#week-14-final-project-presentation)
 <!--
 - [Week 13 prototype presentation](#week-13-prototype-presentation)
   -->
