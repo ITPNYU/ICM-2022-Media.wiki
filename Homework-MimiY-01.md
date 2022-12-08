@@ -42,6 +42,8 @@
 
 * Hank -- [BeRealReal.](https://editor.p5js.org/hankisthatyou/sketches/XK112x0AM)
 
+* Han -- [Blog](https://hanblog.cargo.site/blog-12-1), [The Garden of Forking Paths](https://editor.p5js.org/hz1805/full/UiL661RRr)
+
 ***
 
 ## Week 12
