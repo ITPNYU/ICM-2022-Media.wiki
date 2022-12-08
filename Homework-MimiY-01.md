@@ -34,6 +34,8 @@
 
 * Yuxuan -- [Blog](https://yuxuanqi.notion.site/Final-window-making-10d91850189d4a138d73313da3ae45fe), [ window making: ](https://editor.p5js.org/yuxuanqi9817/sketches/BUgBqbJct)
 
+* Tom -- [Blog](https://tomxia.notion.site/Pixels-Self-Portrait-d5779a69657443c28af1a66cbe729bf1), [Self-Portrait 2.0](https://editor.p5js.org/TomXia/sketches/8K0-0c1MK)
+
 ***
 
 ## Week 12
