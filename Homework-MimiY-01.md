@@ -25,6 +25,8 @@
    * Elif -- [Final Blog](https://zelifergin.cargo.site/Computational-Media-Week-12), [Real or Fake]
 (https://editor.p5js.org/zelifergin/sketches/wJDVw9r2A)
    * Sophie & Maria -- [Blog post](https://www.notion.so/Week-13-f8320354f9cf4e09b7027b835e64759d), [Chaos Collage](https://editor.p5js.org/mpm9038/sketches/D6PF9yiE4)
+   * Lisa -- [Final Blog](https://lisajeong-itp.notion.site/Final-Presentation-4c31148288a2490c8591adb93970c69b), [Abstract]
+(https://editor.p5js.org/lisa2294/sketches/fNEP6ec533)
 
 ***
 
