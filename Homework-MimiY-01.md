@@ -22,6 +22,7 @@
 #### Homework Links
 
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
+   * Elif -- [Final Blog](https://zelifergin.cargo.site/Computational-Media-Week-12), [Real or Fake](https://editor.p5js.org/zelifergin/sketches/wJDVw9r2A)
 
 ***
 
