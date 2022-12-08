@@ -31,6 +31,8 @@
 
 * Anna -- [https://www.notion.so/annanikakinyu/Final-project-presentation-8c97a1efaea345cba4961cbc79db4ce7]
 
+* Yuxuan -- [Blog](https://yuxuanqi.notion.site/Final-window-making-10d91850189d4a138d73313da3ae45fe), [ window making: ](https://editor.p5js.org/yuxuanqi9817/sketches/BUgBqbJct)
+
 ***
 
 ## Week 12
