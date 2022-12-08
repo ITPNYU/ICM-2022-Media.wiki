@@ -24,7 +24,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
    * Elif -- [Final Blog](https://zelifergin.cargo.site/Computational-Media-Week-12), [Real or Fake]
 (https://editor.p5js.org/zelifergin/sketches/wJDVw9r2A)
-   * Sophie & Maria -- [Blog post](https://www.notion.so/Week-13-f8320354f9cf4e09b7027b835e64759d), [Chaos Collage](https://editor.p5js.org/mpm9038/sketches/D6PF9yiE4)
+   * Sophie & Maria -- [Sophie's blog](https://www.notion.so/Week-13-f8320354f9cf4e09b7027b835e64759d), [Chaos Collage](https://editor.p5js.org/mpm9038/sketches/D6PF9yiE4),[Maria's blog](https://mpm9038.wixsite.com/maria-s-creative-sui/blog)
    * Lisa -- [Final Blog](https://lisajeong-itp.notion.site/Final-Presentation-4c31148288a2490c8591adb93970c69b), [Abstract]
 (https://editor.p5js.org/lisa2294/sketches/fNEP6ec533)
    * Sarah & Bosung -- [Bosung-Blog Post](https://bosungdesigns.com/Physical-Comp-week-10-14-Final), [Sound Memory Game]([Link to Code](https://editor.p5js.org/moksje/full/XR2GqNLVq))
