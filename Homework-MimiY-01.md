@@ -44,6 +44,7 @@
 
 * Han -- [Blog](https://hanblog.cargo.site/blog-12-1), [The Garden of Forking Paths](https://editor.p5js.org/hz1805/full/UiL661RRr)
 
+* Nakyung--[Blog](https://www.notion.so/ICM-W13-47977a5d7d834fb9b6ec03828952300a), [Sketch] (https://editor.p5js.org/ny2162/sketches/cUqP-e2LO)
 ***
 
 ## Week 12
