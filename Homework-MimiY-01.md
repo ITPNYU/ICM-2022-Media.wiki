@@ -27,6 +27,8 @@
    * Sophie & Maria -- [Blog post](https://www.notion.so/Week-13-f8320354f9cf4e09b7027b835e64759d), [Chaos Collage](https://editor.p5js.org/mpm9038/sketches/D6PF9yiE4)
    * Lisa -- [Final Blog](https://lisajeong-itp.notion.site/Final-Presentation-4c31148288a2490c8591adb93970c69b), [Abstract]
 (https://editor.p5js.org/lisa2294/sketches/fNEP6ec533)
+   * Sarah & Bosung -- [Bosung-Blog Post](https://bosungdesigns.com/Physical-Comp-week-10-14-Final), [Sound Memory Game](Link to Code)
+
 
 ***
 
