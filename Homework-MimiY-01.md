@@ -38,6 +38,8 @@
 
 * Zoe -- [Blog](https://zoemargolis.notion.site/Week-13-8d5a7846301545f29cabeb2368475fa3), [Photo Booth](https://editor.p5js.org/zoemargolis/sketches/wBVtOxqT9)
 
+* Kota -- [Blog](https://pewter-pull-70b.notion.site/Particle-Palette-Sound-Visualization-a997eb16943f4b9c861c0cadafeae314), [Sketch](https://editor.p5js.org/kk3632/sketches/BwEnsLlch)
+
 ***
 
 ## Week 12
