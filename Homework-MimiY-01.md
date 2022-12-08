@@ -27,7 +27,7 @@
    * Sophie & Maria -- [Sophie's blog](https://www.notion.so/Week-13-f8320354f9cf4e09b7027b835e64759d), [Chaos Collage](https://editor.p5js.org/mpm9038/sketches/D6PF9yiE4),[Maria's blog](https://mpm9038.wixsite.com/maria-s-creative-sui/blog)
    * Lisa -- [Final Blog](https://lisajeong-itp.notion.site/Final-Presentation-4c31148288a2490c8591adb93970c69b), [Abstract]
 (https://editor.p5js.org/lisa2294/sketches/fNEP6ec533)
-   * Sarah & Bosung -- [Bosung-Blog Post](https://bosungdesigns.com/Physical-Comp-week-10-14-Final), [Sound Memory Game]([Link to Code](https://editor.p5js.org/moksje/full/XR2GqNLVq))
+   * Sarah & Bosung -- [Bosung-Blog Post](https://bosungdesigns.com/Physical-Comp-week-10-14-Final), [[Sarah's Blog Post](https://www.notion.so/Sound-Memory-Game-067fe7346da544a5b4d5c001340bf7a5)]([Link to Code](https://editor.p5js.org/moksje/full/XR2GqNLVq))
 * Mary -- Dance of the Perlins [Final Sketch - no blog yet :(](https://editor.p5js.org/mary-mark/full/7fWkligh1) 
 
 * Anna -- [https://www.notion.so/annanikakinyu/Final-project-presentation-8c97a1efaea345cba4961cbc79db4ce7]
