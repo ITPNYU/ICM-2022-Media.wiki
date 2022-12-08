@@ -36,6 +36,8 @@
 
 * Tom -- [Blog](https://tomxia.notion.site/Pixels-Self-Portrait-d5779a69657443c28af1a66cbe729bf1), [Self-Portrait 2.0](https://editor.p5js.org/TomXia/sketches/8K0-0c1MK)
 
+* Zoe -- [Blog](https://zoemargolis.notion.site/Week-13-8d5a7846301545f29cabeb2368475fa3), [Photo Booth](https://editor.p5js.org/zoemargolis/sketches/wBVtOxqT9)
+
 ***
 
 ## Week 12
