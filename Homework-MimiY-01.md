@@ -30,7 +30,7 @@
    * Sarah & Bosung -- [Bosung-Blog Post](https://bosungdesigns.com/Physical-Comp-week-10-14-Final), [[Sarah's Blog Post](https://www.notion.so/Sound-Memory-Game-067fe7346da544a5b4d5c001340bf7a5)]([Link to Code](https://editor.p5js.org/moksje/full/XR2GqNLVq))
 * Mary -- Dance of the Perlins [Final Sketch - no blog yet :(](https://editor.p5js.org/mary-mark/full/7fWkligh1) 
 
-* Anna -- [https://www.notion.so/annanikakinyu/Final-project-presentation-8c97a1efaea345cba4961cbc79db4ce7]
+* Anna -- (Anna's Final)[https://www.notion.so/annanikakinyu/Final-project-presentation-8c97a1efaea345cba4961cbc79db4ce7]
 
 * Yuxuan -- [Blog](https://yuxuanqi.notion.site/Final-window-making-10d91850189d4a138d73313da3ae45fe), [ window making: ](https://editor.p5js.org/yuxuanqi9817/sketches/BUgBqbJct)
 
