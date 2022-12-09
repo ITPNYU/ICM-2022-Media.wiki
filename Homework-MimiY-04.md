@@ -37,6 +37,8 @@
 
 * Elodie Liu - [Blog](https://quilt-peripheral-c4d.notion.site/Final-Ski-Bunny-f3ab98e892774b8e8d1c2fb54a337e56), [Ski Bunny](https://editor.p5js.org/elodie33/sketches/16WOpx2ZO)
 
+* Xiaoran Chen - [Blog](https://www.notion.so/Final-Project-World-cup-Prediction-74fa7b709ba147ee95ac5863d58e27c4), [World Cup](https://editor.p5js.org/cxran999/full/0u7n1I7Ot)
+
 ***
 
 ## Week 12
