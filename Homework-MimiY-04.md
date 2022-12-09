@@ -26,6 +26,7 @@
    * Peter Zhang, Anvay Kantak -- [Blog](https://wp.nyu.edu/peterzhang_itpblog/icm-final-project-karaoke-for-one/), [karaoke for one]
    * Dipika Titus - [Blog](https://www.notion.so/dipikatitus/Final-Patchwork-Playlist-or-well-4-patches-8cb7eec46e5b4059ba19f0863ab97d9c), [Sketch](https://editor.p5js.org/dipikatitus/sketches/_puYB5IvZ)
    * Becky Hsu - [Blog](https://astonishing-galette-e5f.notion.site/Week-13-Finals-d527f7649aa445f6bd10e09f8156f219), [Sketch](https://editor.p5js.org/dipikatitus/sketches/_puYB5IvZ)
+* Bingrui Fan - [blog](https://www.notion.so/ICM-final-project-ffd4b75553ff4a8aab2821fce030c77c),[sketch](https://editor.p5js.org/ruiruifane/full/E1t6ncnIf)
 
 
 
