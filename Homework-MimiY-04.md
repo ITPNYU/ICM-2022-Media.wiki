@@ -42,7 +42,7 @@
 
 * Alina - [Sketch](https://editor.p5js.org/AliG3386/sketches/pMOCZsRnr)
 
-* Orpheas - [Balance](https://editor.p5js.org/ok2114/sketches/854kJQ7MZp), [Blog post](https://www.notion.so/Week-13-abc37814b6274a64a57dc570d8e522cb]
+* Orpheas - [Balance](https://editor.p5js.org/ok2114/sketches/854kJQ7MZp), [Blog post](https://www.notion.so/Week-13-abc37814b6274a64a57dc570d8e522cb)
 ***
 
 ## Week 12
