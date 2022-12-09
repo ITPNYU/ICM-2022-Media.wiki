@@ -33,6 +33,8 @@
 
 * Simran Chodavarapu - [SweetWheelOfDeath](https://editor.p5js.org/sparkles555/sketches/G9-brkYHH),[Blog](https://www.notion.so/FINAL-project-0b62b2796d2b46d39692802270dd6f36)
 
+* Levitia Sinurat - [FestiveLights](https://editor.p5js.org/lvtss/sketches/CPzlJMqH3),[Blog](https://lvtss.notion.site/Week-13-iCM-Finals-19e0acb12e0c4b5eaf0a34696cfc55d1)
+
 ***
 
 ## Week 12
