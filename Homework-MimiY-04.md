@@ -35,6 +35,8 @@
 
 * Levitia Sinurat - [FestiveLights](https://editor.p5js.org/lvtss/sketches/CPzlJMqH3), [Blog](https://lvtss.notion.site/Week-13-iCM-Finals-19e0acb12e0c4b5eaf0a34696cfc55d1)
 
+* Elodie Liu - [Blog](https://quilt-peripheral-c4d.notion.site/Final-Ski-Bunny-f3ab98e892774b8e8d1c2fb54a337e56), [Ski Bunny](https://editor.p5js.org/elodie33/sketches/16WOpx2ZO)
+
 ***
 
 ## Week 12
