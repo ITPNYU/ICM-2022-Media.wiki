@@ -24,6 +24,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
    * Briana Jones -- [Blog Post](https://bingnaa.github.io/portfolio/work02.html), [scattered love](https://editor.p5js.org/bwj224/sketches/sd8eoGlJf)
    * Peter Zhang, Anvay Kantak -- [Blog](https://wp.nyu.edu/peterzhang_itpblog/icm-final-project-karaoke-for-one/), [karaoke for one]
+   * Dipika Titus - [Blog](https://www.notion.so/dipikatitus/Final-Patchwork-Playlist-or-well-4-patches-8cb7eec46e5b4059ba19f0863ab97d9c), [Sketch](https://editor.p5js.org/dipikatitus/sketches/_puYB5IvZ)
 
 
 ***
