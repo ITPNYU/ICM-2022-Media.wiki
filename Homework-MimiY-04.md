@@ -40,6 +40,7 @@
 * Xiaoran Chen - [Blog](https://www.notion.so/Final-Project-World-cup-Prediction-74fa7b709ba147ee95ac5863d58e27c4), [World Cup](https://editor.p5js.org/cxran999/full/0u7n1I7Ot)
 * Yuke Ding - [Blog](https://noble-crate-609.notion.site/Week-12-final-12ca6a4877a643c98900aba6041e8021), [flow field](https://editor.p5js.org/DingYuke-haha/sketches/vaPBVdm82)
 
+* Alina - [Sketch](https://editor.p5js.org/AliG3386/sketches/pMOCZsRnr)
 ***
 
 ## Week 12
