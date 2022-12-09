@@ -22,6 +22,7 @@
 #### Homework Links
 
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
+   * Briana Jones -- [Blog Post](https://bingnaa.github.io/portfolio/work02.html), [scattered love](https://editor.p5js.org/bwj224/sketches/sd8eoGlJf)
 
 ***
 
