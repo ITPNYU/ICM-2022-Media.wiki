@@ -44,7 +44,7 @@
 
 * Orpheas - [Balance](https://editor.p5js.org/ok2114/sketches/854kJQ7MZp), [Blog post](https://www.notion.so/Week-13-abc37814b6274a64a57dc570d8e522cb)
 
-* Yichun Lan - [Sketch for present](https://editor.p5js.org/yichun/sketches/zK-FHMo7u), [Function Sketch](https://editor.p5js.org/yichun/sketches/32B8ZzLuQ)
+* Yichun Lan - [Blog](https://yichunlan.com/ICM_media_week13),[Sketch for present](https://editor.p5js.org/yichun/sketches/zK-FHMo7u)
 ***
 
 ## Week 12
