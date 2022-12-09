@@ -31,7 +31,7 @@
 
    *Dongxu Xie -[Blog](https://wp.nyu.edu/tischschoolofthearts-dx444_icm_documentation/2022/12/09/dongxus-icm-fina…ect_jade-culture/),[Sketch](https://editor.p5js.org/dx444/sketches/okxeesjq9)
 
-* Simran Chodavarapu - [Sketch](https://editor.p5js.org/sparkles555/sketches/G9-brkYHH)[Blog](https://www.notion.so/FINAL-project-0b62b2796d2b46d39692802270dd6f36)
+* Simran Chodavarapu - [SweetWheelOfDeath](https://editor.p5js.org/sparkles555/sketches/G9-brkYHH),[Blog](https://www.notion.so/FINAL-project-0b62b2796d2b46d39692802270dd6f36)
 
 ***
 
