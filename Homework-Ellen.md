@@ -436,6 +436,6 @@ Hsin-Chien Huang](https://www.youtube.com/watch?v=AvHYZO3yKD4)
 ### In class:
 - Welcome and general notes 
 - Final project presentations
-- Course evaluation (links TBA)
+- Course evaluation 
     - [ICM Section 6 — Full Semester (CODE + MEDIA)](https://m.albert.nyu.edu/app/student/nyuCrseEval/crseEval/1228/22596/T_ITP/10) 
     - [ICM Section 6 — Second Half (MEDIA)](https://m.albert.nyu.edu/app/student/nyuCrseEval/crseEval/1228/22589/T_ITP/10)
