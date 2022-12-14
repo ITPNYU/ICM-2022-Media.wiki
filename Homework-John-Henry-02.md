@@ -342,6 +342,8 @@ You have two weeks to complete your final project.
 
 ## Week 14 Final Project Presentation
 
+### [Week 14 Slides](https://docs.google.com/presentation/d/1f3Ix_Mezd-weRWmpdfXdLXe8vIoBeEtE86-3H9ezgZk/)
+
 - Prepare a 5 minute presentation to demonstrate what your project does that emphasizes its computational aspects. Ideas for what you can shape your presentation:
   - Big Question to Think About: How did "coding" this project help you understand what you were doing in a different way?
   - You don't have to explain the whole thing. Pick one algorithm you wrote and deconstruct it for us.
